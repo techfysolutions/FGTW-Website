@@ -29,7 +29,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     navLinks.forEach(link => {
       link.classList.remove('active');
-      if (link.getAttribute('href') === `#${current}`) {
+      const href = link.getAttribute('href');
+      if (href === `#${current}` || (current === 'hero' && href === '/')) {
         link.classList.add('active');
       }
     });
