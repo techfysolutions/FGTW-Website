@@ -4,6 +4,41 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  /* --- 0. Prefetch Internal Links on Hover/Touch for Instant Navigation --- */
+  const prefetchedUrls = new Set();
+  const saveData = navigator.connection && navigator.connection.saveData;
+  if (!saveData) {
+    const prefetchLink = (anchor) => {
+      if (!anchor || !anchor.href) return;
+      let url;
+      try {
+        url = new URL(anchor.href, window.location.href);
+      } catch (_) {
+        return;
+      }
+      if (url.origin !== window.location.origin) return;
+      if (url.pathname === window.location.pathname && url.search === window.location.search) return;
+      if (url.hash && url.pathname === window.location.pathname) return;
+      const key = url.pathname + url.search;
+      if (prefetchedUrls.has(key)) return;
+      prefetchedUrls.add(key);
+
+      const link = document.createElement('link');
+      link.rel = 'prefetch';
+      link.as = 'document';
+      link.href = key;
+      document.head.appendChild(link);
+    };
+
+    const handleIntent = (e) => {
+      const anchor = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (anchor) prefetchLink(anchor);
+    };
+
+    document.addEventListener('mouseover', handleIntent, { passive: true });
+    document.addEventListener('touchstart', handleIntent, { passive: true });
+  }
+
   /* --- 1. Sticky Navigation & Active Link Highlight --- */
   const navbar = document.getElementById('navbar');
   const navLinks = document.querySelectorAll('.nav-link');
@@ -201,6 +236,19 @@ document.addEventListener('DOMContentLoaded', () => {
     if (heroVideo && heroWrapper) {
       // Ensure video doesn't play automatically; scroll controls playback
       heroVideo.pause();
+
+      // Defer full video buffering until after critical assets load so navigation stays fast
+      const enableFullVideoBuffer = () => {
+        if (heroVideo.preload !== 'auto') {
+          heroVideo.preload = 'auto';
+        }
+      };
+      if (document.readyState === 'complete') {
+        setTimeout(enableFullVideoBuffer, 500);
+      } else {
+        window.addEventListener('load', () => setTimeout(enableFullVideoBuffer, 500), { once: true });
+      }
+      window.addEventListener('scroll', enableFullVideoBuffer, { once: true, passive: true });
 
       let videoScrollInitialized = false;
 

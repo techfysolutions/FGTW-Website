@@ -130,26 +130,25 @@ img {
 .ambient-glow {
   position: fixed;
   border-radius: 50%;
-  filter: blur(140px);
   pointer-events: none;
   z-index: 0;
-  opacity: 0.12;
+  opacity: 0.14;
 }
 
 .glow-1 {
-  top: -100px;
-  right: -100px;
-  width: 500px;
-  height: 500px;
-  background: var(--color-primary);
+  top: -220px;
+  right: -220px;
+  width: 760px;
+  height: 760px;
+  background: radial-gradient(circle, var(--color-primary) 0%, transparent 68%);
 }
 
 .glow-2 {
-  bottom: 20%;
-  left: -150px;
-  width: 600px;
-  height: 600px;
-  background: var(--color-primary-hover);
+  bottom: 10%;
+  left: -260px;
+  width: 860px;
+  height: 860px;
+  background: radial-gradient(circle, var(--color-primary-hover) 0%, transparent 68%);
 }
 
 /* --- Button Component System --- */
@@ -2016,7 +2015,7 @@ img {
 .process-section {
   position: relative;
   padding: 6rem 0;
-  background: linear-gradient(rgba(6, 6, 8, 0.87), rgba(6, 6, 8, 0.87)), url('assets/studio_workshop.png') center/cover no-repeat;
+  background: linear-gradient(rgba(6, 6, 8, 0.87), rgba(6, 6, 8, 0.87)), url('/assets/studio_workshop.jpg') center/cover no-repeat;
   text-align: center;
 }
 
