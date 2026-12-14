@@ -6,9 +6,360 @@
       "**/.*",
       "**/node_modules/**",
       "Services/**",
-      "scratch/**"
+      "scratch/**",
+      "skills/**",
+      "Antigravity Template/**",
+      "Car brand logos/**",
+      "**/*.md"
     ],
     "cleanUrls": true,
-    "trailingSlash": false
+    "trailingSlash": false,
+    "redirects": [
+      {
+        "source": "/services/steam-interior-cleaning",
+        "destination": "/steam-interior-cleaning",
+        "type": 301
+      },
+      {
+        "source": "/services-1/steam-interior-cleaning",
+        "destination": "/steam-interior-cleaning",
+        "type": 301
+      },
+      {
+        "source": "/gallery/steam-interior-cleaning",
+        "destination": "/steam-interior-cleaning",
+        "type": 301
+      },
+      {
+        "source": "/services/star-light",
+        "destination": "/star-light",
+        "type": 301
+      },
+      {
+        "source": "/services-1/star-light",
+        "destination": "/star-light",
+        "type": 301
+      },
+      {
+        "source": "/gallery/star-light",
+        "destination": "/star-light",
+        "type": 301
+      },
+      {
+        "source": "/services/detail-valet",
+        "destination": "/detail-and-valet",
+        "type": 301
+      },
+      {
+        "source": "/services-1/detail-valet",
+        "destination": "/detail-and-valet",
+        "type": 301
+      },
+      {
+        "source": "/gallery/detail-valet",
+        "destination": "/detail-and-valet",
+        "type": 301
+      },
+      {
+        "source": "/services/window-tint",
+        "destination": "/window-tint",
+        "type": 301
+      },
+      {
+        "source": "/services-1/window-tint",
+        "destination": "/window-tint",
+        "type": 301
+      },
+      {
+        "source": "/gallery/window-tint",
+        "destination": "/window-tint",
+        "type": 301
+      },
+      {
+        "source": "/services/parking-sensors",
+        "destination": "/parking-sensors",
+        "type": 301
+      },
+      {
+        "source": "/services-1/parking-sensors",
+        "destination": "/parking-sensors",
+        "type": 301
+      },
+      {
+        "source": "/gallery/parking-sensors",
+        "destination": "/parking-sensors",
+        "type": 301
+      },
+      {
+        "source": "/services/car-wrapping",
+        "destination": "/car-wrapping",
+        "type": 301
+      },
+      {
+        "source": "/services-1/car-wrapping",
+        "destination": "/car-wrapping",
+        "type": 301
+      },
+      {
+        "source": "/gallery/car-wrapping",
+        "destination": "/car-wrapping",
+        "type": 301
+      },
+      {
+        "source": "/services/paint-correction",
+        "destination": "/paint-correction",
+        "type": 301
+      },
+      {
+        "source": "/services-1/paint-correction",
+        "destination": "/paint-correction",
+        "type": 301
+      },
+      {
+        "source": "/gallery/paint-correction",
+        "destination": "/paint-correction",
+        "type": 301
+      },
+      {
+        "source": "/services/dash-cam",
+        "destination": "/dash-cam-installation",
+        "type": 301
+      },
+      {
+        "source": "/services-1/dash-cam",
+        "destination": "/dash-cam-installation",
+        "type": 301
+      },
+      {
+        "source": "/gallery/dash-cam",
+        "destination": "/dash-cam-installation",
+        "type": 301
+      },
+      {
+        "source": "/services/calipers-painting",
+        "destination": "/caliper-painting",
+        "type": 301
+      },
+      {
+        "source": "/services-1/calipers-painting",
+        "destination": "/caliper-painting",
+        "type": 301
+      },
+      {
+        "source": "/gallery/calipers-painting",
+        "destination": "/caliper-painting",
+        "type": 301
+      },
+      {
+        "source": "/services/headlight-restoration",
+        "destination": "/headlight-restoration",
+        "type": 301
+      },
+      {
+        "source": "/services-1/headlight-restoration",
+        "destination": "/headlight-restoration",
+        "type": 301
+      },
+      {
+        "source": "/gallery/headlight-restoration",
+        "destination": "/headlight-restoration",
+        "type": 301
+      },
+      {
+        "source": "/services/paintless-dent-repair",
+        "destination": "/paintless-dent-repair",
+        "type": 301
+      },
+      {
+        "source": "/services-1/paintless-dent-repair",
+        "destination": "/paintless-dent-repair",
+        "type": 301
+      },
+      {
+        "source": "/gallery/paintless-dent-repair",
+        "destination": "/paintless-dent-repair",
+        "type": 301
+      },
+      {
+        "source": "/services/ceramic-coating",
+        "destination": "/ceramic-coating",
+        "type": 301
+      },
+      {
+        "source": "/services-1/ceramic-coating",
+        "destination": "/ceramic-coating",
+        "type": 301
+      },
+      {
+        "source": "/gallery/ceramic-coating",
+        "destination": "/ceramic-coating",
+        "type": 301
+      },
+      {
+        "source": "/services/dechroming",
+        "destination": "/dechroming",
+        "type": 301
+      },
+      {
+        "source": "/services-1/dechroming",
+        "destination": "/dechroming",
+        "type": 301
+      },
+      {
+        "source": "/gallery/dechroming",
+        "destination": "/dechroming",
+        "type": 301
+      },
+      {
+        "source": "/services/ambient-light",
+        "destination": "/ambient-light-installation",
+        "type": 301
+      },
+      {
+        "source": "/services-1/ambient-light",
+        "destination": "/ambient-light-installation",
+        "type": 301
+      },
+      {
+        "source": "/gallery/ambient-light",
+        "destination": "/ambient-light-installation",
+        "type": 301
+      },
+      {
+        "source": "/services/wheel-refurbishment",
+        "destination": "/wheel-refurbishment",
+        "type": 301
+      },
+      {
+        "source": "/services-1/wheel-refurbishment",
+        "destination": "/wheel-refurbishment",
+        "type": 301
+      },
+      {
+        "source": "/gallery/wheel-refurbishment",
+        "destination": "/wheel-refurbishment",
+        "type": 301
+      },
+      {
+        "source": "/services/wheel-protection",
+        "destination": "/wheel-protection",
+        "type": 301
+      },
+      {
+        "source": "/services-1/wheel-protection",
+        "destination": "/wheel-protection",
+        "type": 301
+      },
+      {
+        "source": "/gallery/wheel-protection",
+        "destination": "/wheel-protection",
+        "type": 301
+      },
+      {
+        "source": "/services/chameleon-tint",
+        "destination": "/chameleon-tint",
+        "type": 301
+      },
+      {
+        "source": "/services-1/chameleon-tint",
+        "destination": "/chameleon-tint",
+        "type": 301
+      },
+      {
+        "source": "/gallery/chameleon-tint",
+        "destination": "/chameleon-tint",
+        "type": 301
+      },
+      {
+        "source": "/services/hailstorm-specialist",
+        "destination": "/hailstorm-specialist",
+        "type": 301
+      },
+      {
+        "source": "/services-1/hailstorm-specialist",
+        "destination": "/hailstorm-specialist",
+        "type": 301
+      },
+      {
+        "source": "/gallery/hailstorm-specialist",
+        "destination": "/hailstorm-specialist",
+        "type": 301
+      },
+      {
+        "source": "/services/paint-protection-film",
+        "destination": "/paint-protection-film",
+        "type": 301
+      },
+      {
+        "source": "/services-1/paint-protection-film",
+        "destination": "/paint-protection-film",
+        "type": 301
+      },
+      {
+        "source": "/gallery/paint-protection-film",
+        "destination": "/paint-protection-film",
+        "type": 301
+      },
+      {
+        "source": "/Home",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/home",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/quote",
+        "destination": "/contact",
+        "type": 301
+      },
+      {
+        "source": "/blog",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/post/ppf-vs-ceramic-coating-london",
+        "destination": "/paint-protection-film",
+        "type": 301
+      },
+      {
+        "source": "/post/**",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/blog/**",
+        "destination": "/services",
+        "type": 301
+      },
+      {
+        "source": "/gallery/**",
+        "destination": "/services",
+        "type": 301
+      }
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(png|jpg|jpeg|webp|svg|mp4|woff2)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=2592000"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(css|js)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
+          }
+        ]
+      }
+    ]
   }
 }
