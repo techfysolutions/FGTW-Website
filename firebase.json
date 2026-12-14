@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "Services/**",
+      "scratch/**"
+    ],
+    "cleanUrls": true,
+    "trailingSlash": false
+  }
+}

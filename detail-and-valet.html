@@ -1,0 +1,456 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DETAIL & VALET | FGTW Motors London</title>
+  <meta name="description" content="Comprehensive exterior and interior car detailing and valet services in the UK. Choose from mini, standard, or full luxury detailing packages for your vehicle.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="light-theme">
+
+  <!-- Background Ambient Glow Effects -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="navbar">
+    <div class="container header-content">
+      <a href="index.html#hero" class="logo-wrapper">
+        <img src="assets/logo.png" alt="FGTW Motors Logo" class="brand-logo">
+      </a>
+
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html#hero" class="nav-link">Home</a></li>
+          <li class="nav-item-dropdown">
+            <a href="services.html" class="nav-link active">Services <span class="dropdown-arrow">▾</span></a>
+            <div class="dropdown-menu">
+              <div class="dropdown-grid">
+                <div class="dropdown-col">
+                  <span class="dropdown-heading">Dent Repair & Bodywork</span>
+                  <a href="paintless-dent-repair.html">Paintless Dent Repair (PDR)</a>
+                  <a href="hailstorm-specialist.html">Hailstorm Specialist</a>
+
+                  <span class="dropdown-heading" style="margin-top: 0.8rem;">Paint Protection & Finish</span>
+                  <a href="paint-correction.html">Paint Correction</a>
+                  <a href="ceramic-coating.html">Ceramic Coating</a>
+                  <a href="paint-protection-film.html">Paint Protection Film (PPF)</a>
+                  <a href="headlight-restoration.html">Headlight Restoration</a>
+                </div>
+                <div class="dropdown-col">
+                  <span class="dropdown-heading">Bespoke Styling & Lighting</span>
+                  <a href="star-light.html">Star Light Headliner</a>
+                  <a href="ambient-light-installation.html">Ambient Lighting</a>
+                  <a href="car-wrapping.html">Car Wrapping</a>
+                  <a href="dechroming.html">Dechroming</a>
+                  <a href="window-tint.html">Window Tinting</a>
+                  <a href="chameleon-tint.html">Chameleon Tint</a>
+                </div>
+                <div class="dropdown-col">
+                  <span class="dropdown-heading">Valeting, Wheels & Tech</span>
+                  <a href="steam-interior-cleaning.html">Steam Interior Cleaning</a>
+                  <a href="detail-and-valet.html" class="active">Detail & Valet</a>
+                  <a href="caliper-painting.html">Calipers Painting</a>
+                  <a href="wheel-refurbishment.html">Wheel Refurbishment</a>
+                  <a href="wheel-protection.html">Wheel Protection</a>
+                  <a href="dash-cam-installation.html">Dash Cam Installation</a>
+                  <a href="parking-sensors.html">Parking Sensors</a>
+                </div>
+              </div>
+              <div class="dropdown-footer">
+                <a href="services.html" class="view-all-services-link">View All 19 Services Catalog →</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="DETAIL & VALET">
+          <span>Get a Free Quote</span>
+          <span class="arrow-circle">→</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <img src="assets/logo.png" alt="FGTW Motors" class="drawer-logo">
+      <button class="close-drawer" id="closeDrawerBtn">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html#hero" class="drawer-link">Home</a></li>
+      <li><a href="services.html" class="drawer-link active">Services</a></li>
+      <li><a href="about.html" class="drawer-link">About Us</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="drawer-cta">
+      <button class="btn btn-primary btn-block open-booking-btn" data-service="DETAIL & VALET">Book Appointment</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Dedicated Service Hero Section -->
+    <section class="services-hero-section">
+      <div class="container services-hero-content">
+        <div class="breadcrumb-nav" style="justify-content: center;">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="services.html">Services</a>
+          <span>/</span>
+          <span>DETAIL & VALET</span>
+        </div>
+
+        <h1 class="services-hero-title">DETAIL & VALET</h1>
+
+        <p class="services-hero-desc">
+          Elevate Your Vehicle's Aesthetics and Performance. Are you looking to restore your vehicle's showroom shine and pristine interior?
+        </p>
+
+        <div style="display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap;">
+          <button class="btn btn-primary btn-arrow-pill btn-lg open-booking-btn" data-service="DETAIL & VALET">
+            <span>Book This Service</span>
+            <span class="arrow-circle">→</span>
+          </button>
+          <a href="#overview" class="btn btn-translucent btn-arrow-pill btn-lg">
+            <span>Explore Details</span>
+            <span class="arrow-circle">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content & Sticky Contact Card Layout -->
+    <section class="section-padding" id="overview">
+      <div class="container">
+        <div class="service-detail-layout" style="display: grid; grid-template-columns: 1fr 340px; gap: 2.5rem; align-items: start;">
+          
+          <!-- Left Column: Main Overview & Photo Placeholder -->
+          <div class="service-main-content">
+            <!-- Photo Placeholder Frame -->
+            <div class="image-placeholder-frame" style="height: 340px; margin-bottom: 2rem;">
+              <div class="placeholder-cam-icon" style="font-size: 3rem;">📷</div>
+              <div class="placeholder-tag" style="font-size: 1.1rem;">[ Photo Placeholder: DETAIL & VALET Showcase ]</div>
+              <div class="placeholder-dimensions">Recommended High-Res Aspect Ratio: 1200 x 700 px</div>
+              <div style="margin-top: 0.75rem; font-size: 0.82rem; color: var(--color-primary); font-weight: 600;">Replace this frame with your service photo later</div>
+            </div>
+
+            <!-- CSV Post Body Content -->
+            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2.5rem; box-shadow: var(--shadow-card);">
+              <p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Elevate Your Vehicle's Aesthetics and Performance. Are you looking to restore your vehicle's showroom shine and pristine interior? Do you wish to maintain your car's value and ensure it reflects your personal standards of cleanliness and care? Our Detail &amp; Valet Service is your ultimate solution for transforming your vehicle into a beacon of beauty and excellence on the road.</p>
+<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
+<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Our team of skilled professionals is passionate about cars and understands the significance of detailed cleaning and maintenance. We pride ourselves on our meticulous attention to detail and our unwavering commitment to customer satisfaction. By choosing our service, you're not just getting a car wash; you're investing in a comprehensive care package that revitalizes your vehicle inside and out.</p>
+<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
+<h3 style="color: var(--text-dark); font-size: 1.5rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;">WHEN YOU OPT FOR OUR DETAIL &amp; VALET SERVICE, HERE'S WHAT YOU CAN EXPECT:</h3>
+<ul style="margin-bottom: 1.75rem; padding-left: 1.5rem;" style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">
+  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Exterior Washing and Waxing:</strong> Using high-quality products, we meticulously detail wash your vehicle's exterior to remove dirt, grime, and pollutants. A protective wax finish not only restores the shine but also shields the paint from weathering and fading.</p></li>
+  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Interior Detailing: </strong>We deep clean the interior, including seats, carpets, dashboard, and all nooks and crannies, eliminating dust and stains, leaving your car's interior fresh and hygienic.</p></li>
+  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Window Cleaning:</strong> We ensure crystal-clear visibility by thoroughly cleaning the windows and windshield, enhancing both aesthetics and safety.</p></li>
+  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Engine Bay Cleaning:</strong> A clean engine bay not only looks impressive but can also help in identifying leaks and components that may require maintenance.</p></li>
+  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Tyre and Wheel Detailing: </strong>We clean and detail the wheels and tyres, removing brake dust and grime, and applying a tyre dressing to enhance their appearance.</p></li>
+</ul>
+<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
+<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Transform your vehicle with our Detail &amp; Valet Service and enjoy the pleasure of driving a car that not only performs well but also exudes cleanliness and sophistication. Contact us today to book your service and take the first step towards reviving your vehicle's glory.</p>
+            </div>
+          </div>
+
+          <!-- Right Column: Sticky Contact Us Card -->
+          <aside class="service-sidebar" style="position: sticky; top: 110px;">
+            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2rem; box-shadow: var(--shadow-card);">
+              <span class="card-badge highlight" style="position: static; display: inline-block; margin-bottom: 1rem;">GET IN TOUCH</span>
+              <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.75rem; font-family: var(--font-heading); text-transform: uppercase;">CONTACT FGTW MOTORS</h3>
+              <p style="color: var(--text-dark-muted); font-size: 0.92rem; line-height: 1.55; margin-bottom: 1.5rem;">
+                Speak directly with our technicians or send vehicle photos for a fast price estimate.
+              </p>
+              
+              <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem 0; display: flex; flex-direction: column; gap: 1.1rem;">
+                <li style="display: flex; align-items: center; gap: 0.85rem;">
+                  <span style="font-size: 1.3rem;">📞</span>
+                  <div>
+                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Call / WhatsApp</strong>
+                    <a href="https://wa.me/447724355082" target="_blank" style="color: var(--color-primary); font-weight: 700; text-decoration: none; font-size: 1.05rem;">07724 355082</a>
+                  </div>
+                </li>
+                <li style="display: flex; align-items: center; gap: 0.85rem;">
+                  <span style="font-size: 1.3rem;">📍</span>
+                  <div>
+                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Workshop Location</strong>
+                    <span style="color: var(--text-dark); font-size: 0.9rem; font-weight: 600;">London, UK</span>
+                  </div>
+                </li>
+                <li style="display: flex; align-items: center; gap: 0.85rem;">
+                  <span style="font-size: 1.3rem;">🕒</span>
+                  <div>
+                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Studio Hours</strong>
+                    <span style="color: var(--text-dark-muted); font-size: 0.85rem; font-weight: 500;">Mon – Sat: 8:00 AM – 6:00 PM</span>
+                  </div>
+                </li>
+              </ul>
+
+              <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block" style="text-align: center; display: block; text-decoration: none;">
+                💬 Contact Now
+              </a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- FAQ Section -->
+    <section class="section-padding testimonials-section" id="faqs" style="background: #ffffff; border-top: 1px solid var(--border-light);">
+      <div class="container" style="max-width: 900px;">
+        <div class="section-header text-center">
+          <span class="section-subtitle">FREQUENTLY ASKED QUESTIONS</span>
+          <h2 class="section-title">DETAIL & VALET FAQs</h2>
+          <p class="section-description">Key answers to common questions about our detail & valet service.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+          
+          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
+              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q1.</span> WHAT SETS YOUR DETAIL & VALET SERVICE APART FROM A STANDARD CAR WASH?
+            </h3>
+            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
+              Our service goes beyond the surface, offering comprehensive cleaning, detailing, and protection that not only cleans but also preserves and enhances your vehicle's appearance and value.
+            </p>
+          </div>
+          
+          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
+              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q2.</span> HOW LONG DOES DETAIL & VALET SERVICES TAKE?
+            </h3>
+            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
+              The duration depends on the level of detailing required and the size of your vehicle. A standard valet service typically takes 3-4 hours, while a full detail service can take anywhere from 4 to 8 hours.
+            </p>
+          </div>
+          
+          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
+              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q3.</span> ARE YOUR CLEANING PRODUCTS SAFE FOR MY VEHICLE'S FINISHES?
+            </h3>
+            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
+              Absolutely. We use only high-quality, products that are safe for all vehicle surfaces and finishes.
+            </p>
+          </div>
+          
+          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
+              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q4.</span> HOW DO I SCHUDELE AN APPOINTMENT?
+            </h3>
+            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
+              Just givee us a call or drop us a message to schedule your Detail & Valet Service. We also offer flexible time slots to accommodate your convenience.
+            </p>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Related / Similar Services Section -->
+    <section class="section-padding" style="background: #f8f9fa; border-top: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">EXPLORE SIMILAR OPTIONS</span>
+          <h2 class="section-title">RELATED SERVICES YOU MIGHT NEED</h2>
+          <p class="section-description">Check out other complementary auto detailing and dent repair solutions offered at FGTW Motors.</p>
+        </div>
+        <div class="services-grid">
+
+          <!-- STEAM INTERIOR CLEANING Card -->
+          <div class="service-card" data-category="detailing">
+            <!-- Photo Placeholder & Badge Wrapper (Clickable) -->
+            <a href="steam-interior-cleaning.html" style="display: block; text-decoration: none; position: relative; margin-bottom: 1.25rem;">
+              <span class="card-badge highlight" style="position: absolute; top: 12px; right: 12px; z-index: 10;">Detailing & Valet</span>
+              <div class="image-placeholder-frame" style="margin: 0; width: 100%; height: 180px; border-radius: 12px; border: 2px dashed #cbd5e1; box-sizing: border-box;">
+                <div class="placeholder-cam-icon">📷</div>
+                <div class="placeholder-tag">[ PHOTO PLACEHOLDER: STEAM INTERIOR CLEANING ]</div>
+                <div class="placeholder-dimensions">Click to view STEAM INTERIOR CLEANING page →</div>
+              </div>
+            </a>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="steam-interior-cleaning.html" style="color: inherit; text-decoration: none;">STEAM INTERIOR CLEANING</a></h3>
+            <p class="card-text">Revitalise the interior of your vehicle with our cutting-edge Steam Interior Cleaning Service. </p>
+            
+            <div class="card-footer">
+              <a href="steam-interior-cleaning.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- STAR LIGHT Card -->
+          <div class="service-card" data-category="custom">
+            <!-- Photo Placeholder & Badge Wrapper (Clickable) -->
+            <a href="star-light.html" style="display: block; text-decoration: none; position: relative; margin-bottom: 1.25rem;">
+              <span class="card-badge highlight" style="position: absolute; top: 12px; right: 12px; z-index: 10;">Bespoke & Styling</span>
+              <div class="image-placeholder-frame" style="margin: 0; width: 100%; height: 180px; border-radius: 12px; border: 2px dashed #cbd5e1; box-sizing: border-box;">
+                <div class="placeholder-cam-icon">📷</div>
+                <div class="placeholder-tag">[ PHOTO PLACEHOLDER: STAR LIGHT ]</div>
+                <div class="placeholder-dimensions">Click to view STAR LIGHT page →</div>
+              </div>
+            </a>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="star-light.html" style="color: inherit; text-decoration: none;">STAR LIGHT</a></h3>
+            <p class="card-text">Enhance your driving experience with our Car Interior Star Light — the perfect way to add a touch of luxury.</p>
+            
+            <div class="card-footer">
+              <a href="star-light.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- WINDOW TINT Card -->
+          <div class="service-card" data-category="custom">
+            <!-- Photo Placeholder & Badge Wrapper (Clickable) -->
+            <a href="window-tint.html" style="display: block; text-decoration: none; position: relative; margin-bottom: 1.25rem;">
+              <span class="card-badge highlight" style="position: absolute; top: 12px; right: 12px; z-index: 10;">Bespoke & Styling</span>
+              <div class="image-placeholder-frame" style="margin: 0; width: 100%; height: 180px; border-radius: 12px; border: 2px dashed #cbd5e1; box-sizing: border-box;">
+                <div class="placeholder-cam-icon">📷</div>
+                <div class="placeholder-tag">[ PHOTO PLACEHOLDER: WINDOW TINT ]</div>
+                <div class="placeholder-dimensions">Click to view WINDOW TINT page →</div>
+              </div>
+            </a>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="window-tint.html" style="color: inherit; text-decoration: none;">WINDOW TINT</a></h3>
+            <p class="card-text">Our Window Tinting Service offers both aesthetic appeal and functional benefits for your vehicle.</p>
+            
+            <div class="card-footer">
+              <a href="window-tint.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View All 19 Services Catalog Callout Banner -->
+    <section class="section-padding" style="text-align: center; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff;">
+      <div class="container" style="max-width: 850px;">
+        <span class="section-subtitle" style="color: var(--color-primary);">COMPLETE AUTO CARE CATALOG</span>
+        <h2 style="font-size: 2.4rem; color: #ffffff; text-transform: uppercase; margin-bottom: 1.25rem; font-family: var(--font-display);">
+          LOOKING FOR MORE AUTO CARE OPTIONS?
+        </h2>
+        <p style="color: var(--text-grey-light); font-size: 1.1rem; line-height: 1.6; margin-bottom: 2.25rem;">
+          Discover our full range of 19 specialist detailing, Paintless Dent Repair (PDR), 9H ceramic coatings, and bespoke interior styling services.
+        </p>
+        <a href="services.html" class="btn btn-primary btn-arrow-pill btn-lg" style="text-decoration: none; display: inline-flex;">
+          <span>View All 19 Services Catalog</span>
+          <span class="arrow-circle">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Booking Overlay -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn">&times;</button>
+      <div class="modal-header">
+        <h2>Book DETAIL & VALET</h2>
+        <p>Confirm your appointment request. Our team will contact you promptly.</p>
+      </div>
+      <form id="modalForm">
+        <div class="form-group">
+          <label for="modalService">Selected Service</label>
+          <input type="text" id="modalService" value="DETAIL & VALET" readonly style="background-color: #f1f5f9; font-weight: 600;">
+        </div>
+        <div class="form-row">
+          <div class="form-group col-6">
+            <label for="modalName">Full Name</label>
+            <input type="text" id="modalName" placeholder="Your Name" required>
+          </div>
+          <div class="form-group col-6">
+            <label for="modalPhone">Phone Number</label>
+            <input type="tel" id="modalPhone" placeholder="07xxx xxxxxx" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="modalDate">Preferred Date</label>
+          <input type="date" id="modalDate" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Quote Request</button>
+      </form>
+    </div>
+  </div>
+
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="FGTW Motors" class="footer-logo">
+        <p class="footer-tagline">FGTW Motors — Dent Repair & Auto Detailing Specialist. Restoring luxury perfection in
+          London, UK.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/fgtwmotor/?hl=en" target="_blank" rel="noopener" aria-label="Instagram" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path fill="currentColor"
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/fgtw.motor.7/" target="_blank" rel="noopener" aria-label="Facebook" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path fill="currentColor"
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/447724355082" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path fill="currentColor" d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.12.553 4.182 1.603 5.99L0 24l6.135-1.608A11.986 11.986 0 0012.03 24c6.646 0 12.032-5.385 12.032-12.031C24.063 5.385 18.677 0 12.031 0zm0 22.029c-1.81 0-3.586-.484-5.14-1.402l-.369-.219-3.818 1.001 1.019-3.722-.24-.383a9.986 9.986 0 01-1.528-5.273c0-5.523 4.495-10.018 10.076-10.018 5.58 0 10.076 4.495 10.076 10.018 0 5.522-4.496 10.018-10.076 10.018z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-center container">
+      <p>&copy; 2026 FGTW Motors. All rights reserved. Professional Car Detailers London.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>

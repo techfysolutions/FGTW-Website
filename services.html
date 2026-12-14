@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | FGTW Motors - Dent Repair & Detailing London</title>
+  <meta name="description"
+    content="Explore all 19 specialist services by FGTW Motors in London: Paintless Dent Repair (PDR), Paint Correction, Ceramic Coating, Starlight Headliners, PPF, Wrapping, and Valeting.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="light-theme">
+
+  <!-- Background Ambient Glow Effects -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="navbar">
+    <div class="container header-content">
+      <a href="index.html#hero" class="logo-wrapper">
+        <img src="assets/logo.png" alt="FGTW Motors Logo" class="brand-logo">
+      </a>
+
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html#hero" class="nav-link">Home</a></li>
+          <li class="nav-item-dropdown">
+            <a href="services.html" class="nav-link active">Services <span class="dropdown-arrow">▾</span></a>
+            <div class="dropdown-menu">
+              <div class="dropdown-grid">
+                <div class="dropdown-col">
+                  <span class="dropdown-heading">Dent Repair & Bodywork</span>
+                  <a href="paintless-dent-repair.html">Paintless Dent Repair (PDR)</a>
+                  <a href="hailstorm-specialist.html">Hailstorm Specialist</a>
+
+                  <span class="dropdown-heading" style="margin-top: 0.8rem;">Paint Protection & Finish</span>
+                  <a href="paint-correction.html">Paint Correction</a>
+                  <a href="ceramic-coating.html">Ceramic Coating</a>
+                  <a href="paint-protection-film.html">Paint Protection Film (PPF)</a>
+                  <a href="headlight-restoration.html">Headlight Restoration</a>
+                </div>
+                <div class="dropdown-col">
+                  <span class="dropdown-heading">Bespoke Styling & Lighting</span>
+                  <a href="star-light.html">Star Light Headliner</a>
+                  <a href="ambient-light-installation.html">Ambient Lighting</a>
+                  <a href="car-wrapping.html">Car Wrapping</a>
+                  <a href="dechroming.html">Dechroming</a>
+                  <a href="window-tint.html">Window Tinting</a>
+                  <a href="chameleon-tint.html">Chameleon Tint</a>
+                </div>
+                <div class="dropdown-col">
+                  <span class="dropdown-heading">Valeting, Wheels & Tech</span>
+                  <a href="steam-interior-cleaning.html">Steam Interior Cleaning</a>
+                  <a href="detail-and-valet.html">Detail & Valet</a>
+                  <a href="caliper-painting.html">Calipers Painting</a>
+                  <a href="wheel-refurbishment.html">Wheel Refurbishment</a>
+                  <a href="wheel-protection.html">Wheel Protection</a>
+                  <a href="dash-cam-installation.html">Dash Cam Installation</a>
+                  <a href="parking-sensors.html">Parking Sensors</a>
+                </div>
+              </div>
+              <div class="dropdown-footer">
+                <a href="services.html" class="view-all-services-link">View All 19 Services Catalog →</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="General Quote">
+          <span>Get a Free Quote</span>
+          <span class="arrow-circle">→</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-header">
+      <img src="assets/logo.png" alt="FGTW Motors" class="drawer-logo">
+      <button class="close-drawer" id="closeDrawerBtn">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html#hero" class="drawer-link">Home</a></li>
+      <li><a href="services.html" class="drawer-link active">Services</a></li>
+      <li><a href="about.html" class="drawer-link">About Us</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="drawer-cta">
+      <button class="btn btn-primary btn-block open-booking-btn">Book Appointment</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Dedicated Services Hero Section -->
+    <section class="services-hero-section" id="services-hero">
+      <div class="container services-hero-content">
+        <div class="breadcrumb-nav" style="justify-content: center;">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Our Services</span>
+        </div>
+
+        <h1 class="services-hero-title">OUR 19 EXPERT AUTOMOTIVE SERVICES</h1>
+
+        <p class="services-hero-desc">
+          Browse our complete catalog of 19 specialist auto care services in London. Click any service card or button below to view full details and FAQs.
+        </p>
+
+        <!-- Category Filter Buttons -->
+        <div class="filter-tabs" style="margin-top: 0;">
+          <button class="tab-btn active" data-filter="all">All 19 Services</button>
+          <button class="tab-btn" data-filter="pdr">Dent Repair</button>
+          <button class="tab-btn" data-filter="correction">Paint & Ceramic</button>
+          <button class="tab-btn" data-filter="custom">Bespoke & Styling</button>
+          <button class="tab-btn" data-filter="detailing">Valeting & Detailing</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section class="section-padding" id="services-list">
+      <div class="container">
+        <div class="services-grid">
+
+          <!-- STEAM INTERIOR CLEANING Card -->
+          <div class="service-card" data-category="detailing">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="steam-interior-cleaning.html"><img src="assets/services/steam_interior.png" alt="Steam Interior Cleaning" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="steam-interior-cleaning.html" style="color: inherit; text-decoration: none;">STEAM INTERIOR CLEANING</a></h3>
+            <p class="card-text">Revitalise the interior of your vehicle with our cutting-edge Steam Interior Cleaning Service. </p>
+            
+            <div class="card-footer">
+              <a href="steam-interior-cleaning.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- STAR LIGHT Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="star-light.html"><img src="assets/starlight.png" alt="Star Light Headliner" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="star-light.html" style="color: inherit; text-decoration: none;">STAR LIGHT</a></h3>
+            <p class="card-text">Enhance your driving experience with our Car Interior Star Light — the perfect way to add a touch of luxury.</p>
+            
+            <div class="card-footer">
+              <a href="star-light.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- DETAIL & VALET Card -->
+          <div class="service-card" data-category="detailing">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="detail-and-valet.html"><img src="assets/hero_side.png" alt="Detail & Valet" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="detail-and-valet.html" style="color: inherit; text-decoration: none;">DETAIL & VALET</a></h3>
+            <p class="card-text">Elevate Your Vehicle's Aesthetics and Performance. Are you looking to restore your vehicle's showroom shine and pristine interior?</p>
+            
+            <div class="card-footer">
+              <a href="detail-and-valet.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- WINDOW TINT Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="window-tint.html"><img src="assets/services/chameleon_tint.png" alt="Window Tint" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="window-tint.html" style="color: inherit; text-decoration: none;">WINDOW TINT</a></h3>
+            <p class="card-text">Our Window Tinting Service offers both aesthetic appeal and functional benefits for your vehicle.</p>
+            
+            <div class="card-footer">
+              <a href="window-tint.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- PARKING SENSORS Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="parking-sensors.html"><img src="assets/services/parking_sensors.png" alt="Parking Sensors" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="parking-sensors.html" style="color: inherit; text-decoration: none;">PARKING SENSORS</a></h3>
+            <p class="card-text">Make parking safer and easier with our professional Parking Sensors Installation.</p>
+            
+            <div class="card-footer">
+              <a href="parking-sensors.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- CAR WRAPPING Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="car-wrapping.html"><img src="assets/services/car_wrapping.png" alt="Car Wrapping" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="car-wrapping.html" style="color: inherit; text-decoration: none;">CAR WRAPPING</a></h3>
+            <p class="card-text">Elevate the appearance and longevity of your vehicle with our premier Car Wrapping Service. </p>
+            
+            <div class="card-footer">
+              <a href="car-wrapping.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- PAINT CORRECTION Card -->
+          <div class="service-card" data-category="correction">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="paint-correction.html"><img src="assets/paint_correction.png" alt="Paint Correction" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="paint-correction.html" style="color: inherit; text-decoration: none;">PAINT CORRECTION</a></h3>
+            <p class="card-text">Elevate the appearance of your vehicle with our premier Machine Polishing Service. </p>
+            
+            <div class="card-footer">
+              <a href="paint-correction.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- DASH CAM Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="dash-cam-installation.html"><img src="assets/studio_workshop.png" alt="Dash Cam Installation" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="dash-cam-installation.html" style="color: inherit; text-decoration: none;">DASH CAM</a></h3>
+            <p class="card-text">Enhance your safety and security with our professional Dash Cam Installation service. </p>
+            
+            <div class="card-footer">
+              <a href="dash-cam-installation.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- CALIPERS PAINTING Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="caliper-painting.html"><img src="assets/services/caliper_painting.png" alt="Calipers Painting" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="caliper-painting.html" style="color: inherit; text-decoration: none;">CALIPERS PAINTING</a></h3>
+            <p class="card-text">Our Callipers Painting Service transforms the appearance of your vehicle by adding a stylish and personalized touch to your wheels. </p>
+            
+            <div class="card-footer">
+              <a href="caliper-painting.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- HEADLIGHT RESTORATION Card -->
+          <div class="service-card" data-category="correction">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="headlight-restoration.html"><img src="assets/services/headlight.png" alt="Headlight Restoration" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="headlight-restoration.html" style="color: inherit; text-decoration: none;">HEADLIGHT RESTORATION</a></h3>
+            <p class="card-text">Elevate the safety and appearance of your vehicle with our expert Headlight Restoration Service. </p>
+            
+            <div class="card-footer">
+              <a href="headlight-restoration.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- PAINTLESS DENT REPAIR Card -->
+          <div class="service-card" data-category="pdr">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="paintless-dent-repair.html"><img src="assets/services/pdr.png" alt="Paintless Dent Repair" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="paintless-dent-repair.html" style="color: inherit; text-decoration: none;">PAINTLESS DENT REPAIR</a></h3>
+            <p class="card-text">Our (PDR) service offers a revolutionary approach to dent removal, preserving your paintwork. </p>
+            
+            <div class="card-footer">
+              <a href="paintless-dent-repair.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- CERAMIC COATING Card -->
+          <div class="service-card" data-category="correction">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="ceramic-coating.html"><img src="assets/services/ceramic_coating.png" alt="Ceramic Coating" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="ceramic-coating.html" style="color: inherit; text-decoration: none;">CERAMIC COATING</a></h3>
+            <p class="card-text">Our Ceramic coating provides an advanced level of protection for your vehicle's paintwork. </p>
+            
+            <div class="card-footer">
+              <a href="ceramic-coating.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- DECHROMING Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="dechroming.html"><img src="assets/services/dechroming.png" alt="Dechrome (Chrome Delete)" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="dechroming.html" style="color: inherit; text-decoration: none;">DECHROMING</a></h3>
+            <p class="card-text">Transform the aesthetic of your vehicle with our premium Dechroming Service. </p>
+            
+            <div class="card-footer">
+              <a href="dechroming.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- AMBIENT LIGHT Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="ambient-light-installation.html"><img src="assets/services/ambient_light.png" alt="Ambient Light" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="ambient-light-installation.html" style="color: inherit; text-decoration: none;">AMBIENT LIGHT</a></h3>
+            <p class="card-text">Our Ambient Light Installation service transforms your vehicle's interior.</p>
+            
+            <div class="card-footer">
+              <a href="ambient-light-installation.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- WHEEL REFURBISHMENT Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="wheel-refurbishment.html"><img src="assets/services/wheel_refurb.png" alt="Wheel Refurbishment" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="wheel-refurbishment.html" style="color: inherit; text-decoration: none;">WHEEL REFURBISHMENT</a></h3>
+            <p class="card-text">Our Wheel Refurbishment Service revitalizes the appearance and integrity of your vehicle's wheels.</p>
+            
+            <div class="card-footer">
+              <a href="wheel-refurbishment.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- WHEEL PROTECTION Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="wheel-protection.html"><img src="assets/services/wheel_protection.png" alt="Wheel Protection" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="wheel-protection.html" style="color: inherit; text-decoration: none;">WHEEL PROTECTION</a></h3>
+            <p class="card-text">Protect your rims from curb damage and scratches with our Certified AlloyGator Wheel Protection service. Available in 14 colors to match or enhance your vehicle's style while safeguarding your investment.</p>
+            
+            <div class="card-footer">
+              <a href="wheel-protection.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- CHAMELEON TINT Card -->
+          <div class="service-card" data-category="custom">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="chameleon-tint.html"><img src="assets/services/chameleon_tint.png" alt="Chameleon Tint" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="chameleon-tint.html" style="color: inherit; text-decoration: none;">CHAMELEON TINT</a></h3>
+            <p class="card-text">Our Chameleon Tint offers an innovative  solution for your vehicle's windows, combining privacy with an extraordinary visual effect.</p>
+            
+            <div class="card-footer">
+              <a href="chameleon-tint.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- HAILSTORM SPECIALIST Card -->
+          <div class="service-card" data-category="pdr">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="hailstorm-specialist.html"><img src="assets/services/hailstorm.png" alt="Hailstorm Specialist" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="hailstorm-specialist.html" style="color: inherit; text-decoration: none;">HAILSTORM SPECIALIST</a></h3>
+            <p class="card-text">Our Hailstorm Specialist Service provides a comprehensive solution for vehicles affected by hail damage. </p>
+            
+            <div class="card-footer">
+              <a href="hailstorm-specialist.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+
+          <!-- PAINT PROTECTION FILM Card -->
+          <div class="service-card" data-category="correction">
+            
+            <!-- Photo Placeholder & Badge Wrapper (Clickable to Page) -->
+            <div class="card-image-bg">
+              <a href="paint-protection-film.html"><img src="assets/hero.png" alt="Paint Protection Film" class="card-img-preview"></a>
+            </div>
+
+            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="paint-protection-film.html" style="color: inherit; text-decoration: none;">PAINT PROTECTION FILM</a></h3>
+            <p class="card-text">Our Paint Protection Film service offers an effective solution to safeguard your vehicle's paintwork.</p>
+            
+            <div class="card-footer">
+              <a href="paint-protection-film.html" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
+                View Service Page →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Satisfaction Banner -->
+    <section class="section-padding owner-message-section">
+      <div class="container">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+          <span class="section-subtitle">UNMATCHED GUARANTEE</span>
+          <h2 class="section-title">NEED A CUSTOM OR BESPOKE PACKAGE?</h2>
+          <p style="color: var(--text-dark-muted); font-size: 1.1rem; margin-bottom: 2rem;">
+            Send photos of your vehicle's condition or dent directly to our technicians over WhatsApp for a free, instant estimate.
+          </p>
+          <div style="display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap;">
+            <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-arrow-pill btn-lg">
+              <span>Send Photos via WhatsApp</span>
+              <span class="arrow-circle">💬</span>
+            </a>
+            <button class="btn btn-secondary btn-arrow-pill btn-lg open-booking-btn" data-service="General Estimate">
+              <span>Request Callback</span>
+              <span class="arrow-circle">📞</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Booking Overlay -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn">&times;</button>
+      <div class="modal-header">
+        <h2>Book Your Appointment</h2>
+        <p>Select your preferred service and time. Our team will confirm your quote promptly.</p>
+      </div>
+      <form id="modalForm">
+        <div class="form-group">
+          <label for="modalService">Selected Service</label>
+          <select id="modalService">
+            <option value="STEAM INTERIOR CLEANING">STEAM INTERIOR CLEANING</option><option value="STAR LIGHT">STAR LIGHT</option><option value="DETAIL & VALET">DETAIL & VALET</option><option value="WINDOW TINT">WINDOW TINT</option><option value="PARKING SENSORS">PARKING SENSORS</option><option value="CAR WRAPPING">CAR WRAPPING</option><option value="PAINT CORRECTION">PAINT CORRECTION</option><option value="DASH CAM">DASH CAM</option><option value="CALIPERS PAINTING">CALIPERS PAINTING</option><option value="HEADLIGHT RESTORATION">HEADLIGHT RESTORATION</option><option value="PAINTLESS DENT REPAIR">PAINTLESS DENT REPAIR</option><option value="CERAMIC COATING">CERAMIC COATING</option><option value="DECHROMING">DECHROMING</option><option value="AMBIENT LIGHT">AMBIENT LIGHT</option><option value="WHEEL REFURBISHMENT">WHEEL REFURBISHMENT</option><option value="WHEEL PROTECTION">WHEEL PROTECTION</option><option value="CHAMELEON TINT">CHAMELEON TINT</option><option value="HAILSTORM SPECIALIST">HAILSTORM SPECIALIST</option><option value="PAINT PROTECTION FILM">PAINT PROTECTION FILM</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group col-6">
+            <label for="modalName">Full Name</label>
+            <input type="text" id="modalName" placeholder="Your Name" required>
+          </div>
+          <div class="form-group col-6">
+            <label for="modalPhone">Phone Number</label>
+            <input type="tel" id="modalPhone" placeholder="07xxx xxxxxx" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="modalDate">Preferred Date</label>
+          <input type="date" id="modalDate" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Appointment Request</button>
+      </form>
+    </div>
+  </div>
+
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="FGTW Motors" class="footer-logo">
+        <p class="footer-tagline">FGTW Motors — Dent Repair & Auto Detailing Specialist. Restoring luxury perfection in
+          London, UK.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/fgtwmotor/?hl=en" target="_blank" rel="noopener" aria-label="Instagram" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path fill="currentColor"
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/fgtw.motor.7/" target="_blank" rel="noopener" aria-label="Facebook" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path fill="currentColor"
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/447724355082" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-btn">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path fill="currentColor" d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.12.553 4.182 1.603 5.99L0 24l6.135-1.608A11.986 11.986 0 0012.03 24c6.646 0 12.032-5.385 12.032-12.031C24.063 5.385 18.677 0 12.031 0zm0 22.029c-1.81 0-3.586-.484-5.14-1.402l-.369-.219-3.818 1.001 1.019-3.722-.24-.383a9.986 9.986 0 01-1.528-5.273c0-5.523 4.495-10.018 10.076-10.018 5.58 0 10.076 4.495 10.076 10.018 0 5.522-4.496 10.018-10.076 10.018z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-center container">
+      <p>&copy; 2026 FGTW Motors. All rights reserved. Professional Car Detailers London.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
