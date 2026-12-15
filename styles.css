@@ -2360,3 +2360,205 @@ img {
   }
 }
 
+
+/* =========================================================
+   Mobile optimisation (phones and small tablets)
+   ========================================================= */
+html, body {
+  overflow-x: clip; /* safety net: no sideways scroll from decorative glows */
+}
+
+@media (max-width: 992px) {
+  /* About hero: stack text and photo instead of squeezing the photo into a thin strip */
+  .about-hero-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .about-hero-img {
+    height: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Header: compact bar so the logo, quote button and menu fit */
+  .site-header,
+  .site-header.scrolled {
+    padding: 0.6rem 0;
+  }
+  .container {
+    padding: 0 1.15rem;
+  }
+  .brand-logo,
+  .scrolled .brand-logo {
+    height: 38px;
+  }
+  .header-actions {
+    gap: 0.5rem;
+  }
+  .header-actions .btn {
+    padding: 0.55rem 1rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.4px;
+    gap: 0;
+    box-shadow: none;
+  }
+  .header-actions .btn .arrow-circle {
+    display: none;
+  }
+  .mobile-menu-toggle {
+    width: 44px;
+    height: 44px;
+    padding: 12px 8px;
+    margin-right: -8px;
+  }
+  .close-drawer {
+    width: 44px;
+    height: 44px;
+  }
+  .drawer-link {
+    display: block;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+
+  /* Buttons: smaller, and allowed to wrap instead of pushing past the screen edge */
+  .btn {
+    white-space: normal;
+    max-width: 100%;
+  }
+  .btn-lg,
+  .btn-arrow-pill {
+    padding: 0.75rem 1.4rem;
+    font-size: 0.85rem;
+  }
+  .btn-arrow-pill .arrow-circle {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+  }
+  .hero-actions-ref {
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+
+  /* Headings */
+  .section-padding {
+    padding: 4rem 0;
+  }
+  .section-title,
+  .section-title[style] {
+    font-size: 1.75rem !important;
+  }
+  .about-hero-section,
+  .services-hero-section {
+    padding-top: 6.5rem;
+    padding-bottom: 3.5rem;
+  }
+  .about-hero-title,
+  .services-hero-title {
+    font-size: 2.1rem;
+  }
+  .about-hero-description,
+  .services-hero-desc {
+    font-size: 1rem;
+  }
+  .about-pill-badge {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.9rem;
+  }
+  .about-experience-floating {
+    bottom: 16px;
+    left: 16px;
+    padding: 0.75rem 1.1rem;
+  }
+  .about-hero-img {
+    height: 260px;
+  }
+  h2[style*="font-size: 2.4rem"],
+  h2[style*="font-size: 2.2rem"] {
+    font-size: 1.7rem !important;
+  }
+
+  /* Service and area pages: content cards had desktop padding */
+  .service-detail-layout > div > div[style*="padding: 2.5rem"],
+  .service-sidebar > div[style*="padding: 2rem"] {
+    padding: 1.4rem !important;
+  }
+  .service-detail-layout ul[style*="padding-left"] {
+    padding-left: 1.1rem !important;
+  }
+  .image-placeholder-frame[style*="height: 340px"] {
+    height: 220px !important;
+  }
+  div[style*="padding: 1.75rem 2rem"] {
+    padding: 1.25rem 1.25rem !important;
+  }
+
+  /* Home hero: pinned at one screen tall, so phase 1 must fit below the fixed header */
+  .hero-section.hero-video-theme {
+    height: 100vh;
+    height: 100svh;
+    min-height: 600px;
+    padding-top: 4.75rem;
+    padding-bottom: 4.5rem;
+  }
+  .hero-container-ref {
+    align-items: flex-start;
+  }
+  .hero-badge {
+    padding: 0.3rem 0.85rem;
+    margin-bottom: 1rem;
+    max-width: 100%;
+  }
+  .badge-text {
+    font-size: 0.68rem;
+    letter-spacing: 0.6px;
+  }
+  .hero-title-ref {
+    font-size: 1.85rem;
+    line-height: 1.1;
+    letter-spacing: 0;
+    margin-bottom: 1.1rem;
+  }
+  .hero-desc-box {
+    padding: 0.9rem 1rem;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .desc-text-wrapper p,
+  .experience-highlight {
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  .hero-video-theme .hero-actions-ref {
+    margin-bottom: 0;
+  }
+  .scroll-mouse-indicator {
+    display: none;
+  }
+  .hero-phase-heading {
+    font-size: 1.6rem;
+  }
+
+  /* Contact page */
+  .studio-info-card {
+    padding: 1.75rem 1.4rem;
+  }
+  .studio-info-card h2 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .header-actions .btn {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.66rem;
+  }
+  .hero-title-ref {
+    font-size: 1.6rem;
+  }
+  .about-hero-title,
+  .services-hero-title {
+    font-size: 1.8rem;
+  }
+}
