@@ -2562,3 +2562,15 @@ html, body {
     font-size: 1.8rem;
   }
 }
+
+/* Note shown under an enquiry form after it opens WhatsApp */
+.form-whatsapp-note {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.4);
+  color: var(--text-dark);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
