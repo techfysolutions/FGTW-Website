@@ -343,6 +343,15 @@
     ],
     "headers": [
       {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
         "source": "**/*.@(png|jpg|jpeg|webp|svg|mp4|woff2)",
         "headers": [
           {
