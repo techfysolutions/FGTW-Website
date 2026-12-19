@@ -223,6 +223,71 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* --- 5b. Every enquiry form sends its details to WhatsApp --- */
+  // Same approach as the /lp/ landing pages: no backend, the form opens a WhatsApp
+  // chat to the studio with the customer's details already typed in.
+  const WA_NUMBER = '447724355082';
+  const enquiryForms = document.querySelectorAll('#bookingForm, #modalForm, #quickContactForm, #contactPageForm, #aboutContactForm');
+
+  const phoneOk = (v) => /^(\+?44|0)\d{9,10}$/.test(v.replace(/[^\d+]/g, ''));
+  const niceDate = (iso) => {
+    const d = new Date(iso + 'T12:00:00');
+    if (isNaN(d)) return iso;
+    return d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+  };
+  const todayIso = new Date().toISOString().split('T')[0];
+
+  enquiryForms.forEach((form) => {
+    form.removeAttribute('onsubmit');
+    form.onsubmit = null;
+    form.setAttribute('novalidate', '');
+
+    const tel = form.querySelector('input[type="tel"]');
+    if (tel) tel.addEventListener('input', () => tel.setCustomValidity(''));
+    form.querySelectorAll('input[type="date"]').forEach((d) => { if (!d.min) d.min = todayIso; });
+
+    const note = document.createElement('p');
+    note.className = 'form-whatsapp-note';
+    note.setAttribute('role', 'status');
+    note.hidden = true;
+    form.appendChild(note);
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (tel) tel.setCustomValidity(tel.value && !phoneOk(tel.value) ? 'Please enter a UK phone number, e.g. 07123 456789' : '');
+      if (!form.reportValidity()) return;
+
+      const isBooking = !!form.querySelector('input[type="date"]');
+      const lines = [isBooking
+        ? 'Hi FGTW Motors, I would like to book an appointment.'
+        : 'Hi FGTW Motors, I would like a free quote.', ''];
+
+      form.querySelectorAll('input, select, textarea').forEach((field) => {
+        if (field.type === 'submit' || field.type === 'hidden') return;
+        let value = field.value.trim();
+        if (field.tagName === 'SELECT' && field.selectedIndex >= 0) value = field.options[field.selectedIndex].text.trim();
+        if (!value) return;
+        if (field.type === 'date') value = niceDate(value);
+        const label = form.querySelector('label[for="' + field.id + '"]');
+        const name = label ? label.textContent.trim().replace(/\s*\/\s*WhatsApp$/i, '') : (field.name || field.id);
+        lines.push(name + ': ' + value);
+      });
+      lines.push('', '(Sent from ' + window.location.pathname + ' on the website)');
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'generate_lead', form_id: form.id, page_path: window.location.pathname });
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'generate_lead', { form_id: form.id, page_path: window.location.pathname });
+      }
+
+      const url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+      note.textContent = 'WhatsApp has opened with your details. Press send there and we will reply shortly. Nothing opened? Message us on WhatsApp at 07724 355082.';
+      note.hidden = false;
+      const win = window.open(url, '_blank', 'noopener');
+      if (!win) window.location.href = url;
+    });
+  });
+
   /* --- 6. GSAP & ScrollTrigger Animations --- */
   if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
     gsap.registerPlugin(ScrollTrigger);
@@ -481,25 +546,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // Form Submission Handling (Demo feedback)
-    const modalForm = document.getElementById('modalForm');
-    if (modalForm) {
-      modalForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        alert('Thank you! Your quote request has been received. Our team will contact you shortly.');
-        if (bookingModal) bookingModal.classList.remove('active');
-        modalForm.reset();
-      });
-    }
-
-    const aboutContactForm = document.getElementById('aboutContactForm');
-    if (aboutContactForm) {
-      aboutContactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        alert('Thank you for contacting FGTW Motors! We will get back to you promptly.');
-        aboutContactForm.reset();
-      });
-    }
 
   }
 
