@@ -1780,9 +1780,17 @@ img {
   border-radius: var(--radius-card);
   overflow: hidden;
   box-shadow: var(--shadow-card);
-  border: 1px dashed var(--color-primary);
+  border: 1px solid var(--border-light);
   background: var(--bg-light-alt);
   min-height: 420px;
+}
+
+.owner-portrait-img {
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
 }
 
 .image-placeholder-box {
