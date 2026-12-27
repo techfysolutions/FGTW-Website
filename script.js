@@ -71,25 +71,79 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* --- 2. Mobile Drawer Navigation --- */
+  /* --- 2. Overlays: shared behaviour for the mobile menu and booking pop-up ---
+     Locks the page behind, closes on Escape, keeps Tab inside, and hands focus
+     back to whatever opened it. */
+  const overlays = [];
+  const createOverlay = ({ panel, setOpen, focusTarget }) => {
+    let opener = null;
+    const overlay = {
+      panel,
+      open() {
+        if (overlays.includes(overlay)) return;
+        opener = document.activeElement;
+        overlays.push(overlay);
+        setOpen(true);
+        document.body.classList.add('is-locked');
+        focusTarget.focus({ preventScroll: true });
+      },
+      close() {
+        const index = overlays.indexOf(overlay);
+        if (index === -1) return;
+        overlays.splice(index, 1);
+        setOpen(false);
+        if (!overlays.length) document.body.classList.remove('is-locked');
+        if (opener) opener.focus({ preventScroll: true });
+      }
+    };
+    return overlay;
+  };
+
+  document.addEventListener('keydown', (e) => {
+    const top = overlays[overlays.length - 1];
+    if (!top) return;
+    if (e.key === 'Escape') {
+      top.close();
+    } else if (e.key === 'Tab') {
+      const items = top.panel.querySelectorAll('a[href], button, input, select, textarea');
+      const first = items[0];
+      const last = items[items.length - 1];
+      const active = document.activeElement;
+      if (e.shiftKey && (active === first || active === top.panel)) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  });
+
+  /* --- 2b. Mobile Drawer Navigation --- */
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const closeDrawerBtn = document.getElementById('closeDrawerBtn');
   const mobileDrawer = document.getElementById('mobileDrawer');
-  const drawerLinks = document.querySelectorAll('.drawer-link');
 
-  if (mobileMenuBtn && mobileDrawer) {
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileDrawer.classList.add('open');
+  if (mobileMenuBtn && mobileDrawer && closeDrawerBtn) {
+    const scrim = document.createElement('div');
+    scrim.className = 'drawer-scrim';
+    mobileDrawer.before(scrim);
+
+    const drawer = createOverlay({
+      panel: mobileDrawer,
+      focusTarget: closeDrawerBtn,
+      setOpen: (isOpen) => {
+        mobileDrawer.classList.toggle('open', isOpen);
+        scrim.classList.toggle('open', isOpen);
+        mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+      }
     });
 
-    closeDrawerBtn.addEventListener('click', () => {
-      mobileDrawer.classList.remove('open');
-    });
-
-    drawerLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        mobileDrawer.classList.remove('open');
-      });
+    mobileMenuBtn.addEventListener('click', drawer.open);
+    closeDrawerBtn.addEventListener('click', drawer.close);
+    scrim.addEventListener('click', drawer.close);
+    mobileDrawer.querySelectorAll('.drawer-link, .open-booking-btn').forEach(el => {
+      el.addEventListener('click', drawer.close);
     });
   }
 
@@ -98,81 +152,19 @@ document.addEventListener('DOMContentLoaded', () => {
   const serviceCards = document.querySelectorAll('.service-card');
 
   tabBtns.forEach(btn => {
+    btn.setAttribute('aria-pressed', String(btn.classList.contains('active')));
     btn.addEventListener('click', () => {
-      // Remove active class from all
-      tabBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
+      tabBtns.forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
 
       const filterValue = btn.getAttribute('data-filter');
-
       serviceCards.forEach(card => {
-        if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
-          card.style.display = 'flex';
-          setTimeout(() => {
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-          }, 50);
-        } else {
-          card.style.opacity = '0';
-          card.style.transform = 'translateY(20px)';
-          setTimeout(() => {
-            card.style.display = 'none';
-          }, 200);
-        }
+        card.hidden = filterValue !== 'all' && card.getAttribute('data-category') !== filterValue;
       });
     });
   });
-
-  /* --- 4. Interactive Before & After Visual Slider --- */
-  const sliderContainer = document.getElementById('beforeAfterSlider');
-  const beforeImgContainer = document.getElementById('beforeImgContainer');
-  const sliderHandle = document.getElementById('sliderHandle');
-
-  if (sliderContainer && beforeImgContainer && sliderHandle) {
-    let isDragging = false;
-
-    const setSliderPosition = (x) => {
-      const rect = sliderContainer.getBoundingClientRect();
-      let position = x - rect.left;
-
-      if (position < 0) position = 0;
-      if (position > rect.width) position = rect.width;
-
-      const percentage = (position / rect.width) * 100;
-      beforeImgContainer.style.width = `${percentage}%`;
-      sliderHandle.style.left = `${percentage}%`;
-    };
-
-    // Mouse Events
-    sliderContainer.addEventListener('mousedown', (e) => {
-      isDragging = true;
-      setSliderPosition(e.clientX);
-    });
-
-    window.addEventListener('mousemove', (e) => {
-      if (!isDragging) return;
-      setSliderPosition(e.clientX);
-    });
-
-    window.addEventListener('mouseup', () => {
-      isDragging = false;
-    });
-
-    // Touch Events for Mobile
-    sliderContainer.addEventListener('touchstart', (e) => {
-      isDragging = true;
-      setSliderPosition(e.touches[0].clientX);
-    });
-
-    window.addEventListener('touchmove', (e) => {
-      if (!isDragging) return;
-      setSliderPosition(e.touches[0].clientX);
-    });
-
-    window.addEventListener('touchend', () => {
-      isDragging = false;
-    });
-  }
 
   /* --- 5. Interactive Booking Modal System --- */
   const bookingModal = document.getElementById('bookingModal');
@@ -180,6 +172,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const openBookingBtns = document.querySelectorAll('.open-booking-btn');
   const selectedServiceSelect = document.getElementById('selectedService');
   const bookingForm = document.getElementById('bookingForm');
+
+  const booking = bookingModal && createOverlay({
+    panel: bookingModal.querySelector('.modal-card'),
+    focusTarget: bookingModal.querySelector('.modal-card'),
+    setOpen: (isOpen) => bookingModal.classList.toggle('active', isOpen)
+  });
 
   // Set default booking date to tomorrow
   const bookingDateInput = document.getElementById('bookingDate');
@@ -204,22 +202,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
-      bookingModal.classList.add('active');
+      if (booking) booking.open();
     });
   });
 
-  if (closeModalBtn) {
-    closeModalBtn.addEventListener('click', () => {
-      bookingModal.classList.remove('active');
-    });
-  }
+  if (booking) {
+    if (closeModalBtn) closeModalBtn.addEventListener('click', booking.close);
 
-  // Close modal when clicking outside modal card
-  if (bookingModal) {
+    // Close when clicking outside the card
     bookingModal.addEventListener('click', (e) => {
-      if (e.target === bookingModal) {
-        bookingModal.classList.remove('active');
-      }
+      if (e.target === bookingModal) booking.close();
     });
   }
 
@@ -288,15 +280,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* --- 6. GSAP & ScrollTrigger Animations --- */
-  if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+  /* --- 6. Home hero: scroll-driven studio video ---
+     The only scroll animation on the site. Everything else appears straight away. */
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
     gsap.registerPlugin(ScrollTrigger);
 
-    // A. Hero Section Video Scroll Scrub & Interactive Phase Sequence
     const heroVideo = document.getElementById('heroVideo');
     const heroWrapper = document.getElementById('hero-scroll-wrapper');
     const scrubBarFill = document.getElementById('scrubBarFill');
-    const scrubProgressPercent = document.getElementById('scrubProgressPercent');
 
     if (heroVideo && heroWrapper) {
       // Ensure video doesn't play automatically; scroll controls playback
@@ -328,12 +320,12 @@ document.addEventListener('DOMContentLoaded', () => {
           console.warn('Video currentTime setup:', e);
         }
 
-        // 1. Create Pinned GSAP Scroll Timeline
+        // 1. Pin the hero and tie the video to scroll
         const heroTimeline = gsap.timeline({
           scrollTrigger: {
             trigger: heroWrapper,
             start: 'top top',
-            end: '+=2400',
+            end: '+=1800',
             pin: '#hero',
             scrub: 0.8,
             anticipatePin: 1,
@@ -345,105 +337,22 @@ document.addEventListener('DOMContentLoaded', () => {
                   heroVideo.currentTime = targetTime;
                 }
               }
-              // Update interactive progress bar UI
-              const percentage = Math.round(self.progress * 100);
-              if (scrubBarFill) scrubBarFill.style.width = percentage + '%';
-              if (scrubProgressPercent) scrubProgressPercent.innerText = percentage + '%';
+              if (scrubBarFill) scrubBarFill.style.transform = 'scaleX(' + self.progress + ')';
             }
           }
         });
 
-        // 2. Multi-Phase Content Transitions
+        // 2. Three text steps, one at a time: each leaves before the next arrives.
+        // autoAlpha also sets visibility, so hidden steps can't be clicked or tabbed into.
+        const leave = { autoAlpha: 0, y: -24, duration: 0.14, ease: 'power2.inOut' };
+        const hidden = { autoAlpha: 0, y: 24 };
+        const enter = { autoAlpha: 1, y: 0, duration: 0.14, ease: 'power2.out' };
         heroTimeline
-          // Phase 1 Fade Out (Intro -> Feature Showcase)
-          .to('.hero-phase-1', {
-            opacity: 0,
-            y: -25,
-            duration: 0.22,
-            ease: 'power2.inOut',
-            onStart: () => {
-              const el = document.querySelector('.hero-phase-1');
-              if (el) el.style.pointerEvents = 'none';
-            },
-            onReverseComplete: () => {
-              const el = document.querySelector('.hero-phase-1');
-              if (el) el.style.pointerEvents = 'auto';
-            }
-          }, 0.22)
-          
-          // Phase 2 Fade In & Reveal
-          .fromTo('.hero-phase-2', {
-            opacity: 0,
-            y: 35,
-            visibility: 'hidden'
-          }, {
-            opacity: 1,
-            y: 0,
-            visibility: 'visible',
-            duration: 0.25,
-            ease: 'power2.out',
-            onStart: () => {
-              const el = document.querySelector('.hero-phase-2');
-              if (el) el.style.pointerEvents = 'auto';
-            },
-            onReverseComplete: () => {
-              const el = document.querySelector('.hero-phase-2');
-              if (el) el.style.pointerEvents = 'none';
-            }
-          }, 0.30)
-          
-          // Feature Cards Micro-stagger
-          .from('.hero-feature-card', {
-            opacity: 0,
-            y: 20,
-            stagger: 0.06,
-            duration: 0.18,
-            ease: 'power2.out'
-          }, 0.34)
-          
-          // Phase 2 Fade Out
-          .to('.hero-phase-2', {
-            opacity: 0,
-            y: -25,
-            duration: 0.22,
-            ease: 'power2.inOut',
-            onStart: () => {
-              const el = document.querySelector('.hero-phase-2');
-              if (el) el.style.pointerEvents = 'none';
-            }
-          }, 0.62)
-
-          // Phase 3 Fade In (Trust Metrics & Final Booking CTA)
-          .fromTo('.hero-phase-3', {
-            opacity: 0,
-            y: 35,
-            visibility: 'hidden'
-          }, {
-            opacity: 1,
-            y: 0,
-            visibility: 'visible',
-            duration: 0.25,
-            ease: 'power2.out',
-            onStart: () => {
-              const el = document.querySelector('.hero-phase-3');
-              if (el) el.style.pointerEvents = 'auto';
-            },
-            onReverseComplete: () => {
-              const el = document.querySelector('.hero-phase-3');
-              if (el) el.style.pointerEvents = 'none';
-            }
-          }, 0.68);
-
-        // Fade out mouse scroll indicator as user begins scrolling
-        gsap.to('.scroll-mouse-indicator', {
-          opacity: 0,
-          scrollTrigger: {
-            trigger: heroWrapper,
-            start: 'top top',
-            end: '+=180',
-            scrub: true
-          }
-        });
+          .to('.hero-phase-1', { ...leave }, 0.16)
+          .fromTo('.hero-phase-2', { ...hidden }, { ...enter }, 0.3)
+          .to('.hero-phase-2', { ...leave }, 0.6)
+          .fromTo('.hero-phase-3', { ...hidden }, { ...enter }, 0.74)
+          .to({}, { duration: 0.12 }); // hold the last step before the page moves on
       };
 
       if (heroVideo.readyState >= 1) {
@@ -453,100 +362,6 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(initVideoScroll, 400);
       }
     }
-
-    // B. Section Title & Subtitle Reveals
-    const sectionHeaders = document.querySelectorAll('.section-header');
-    sectionHeaders.forEach(header => {
-      gsap.from(header, {
-        y: 40,
-        opacity: 0,
-        duration: 0.9,
-        ease: 'power2.out',
-        scrollTrigger: {
-          trigger: header,
-          start: 'top 85%',
-          toggleActions: 'play none none reverse'
-        }
-      });
-    });
-
-    // C. ScrollTrigger.batch() for 14 Service Cards
-    ScrollTrigger.batch('.service-card', {
-      interval: 0.08,
-      batchMax: 4,
-      onEnter: batch => gsap.to(batch, {
-        opacity: 1,
-        y: 0,
-        stagger: 0.12,
-        duration: 0.7,
-        ease: 'power2.out',
-        overwrite: true
-      }),
-      onLeaveBack: batch => gsap.to(batch, {
-        opacity: 0,
-        y: 35,
-        duration: 0.4,
-        overwrite: true
-      }),
-      start: 'top 88%'
-    });
-
-    // Refresh ScrollTrigger when filter tab is clicked
-    tabBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        setTimeout(() => {
-          ScrollTrigger.refresh();
-        }, 220);
-      });
-    });
-
-    // D. Owner Message Section Animation
-    gsap.from('.owner-image-frame', {
-      scale: 0.92,
-      opacity: 0,
-      duration: 1,
-      ease: 'power2.out',
-      scrollTrigger: {
-        trigger: '#owner-message',
-        start: 'top 75%',
-        toggleActions: 'play none none reverse'
-      }
-    });
-
-    gsap.from('.owner-text-col > *', {
-      x: 40,
-      opacity: 0,
-      duration: 0.8,
-      stagger: 0.15,
-      ease: 'power2.out',
-      scrollTrigger: {
-        trigger: '#owner-message',
-        start: 'top 75%',
-        toggleActions: 'play none none reverse'
-      }
-    });
-
-    // E. Why Choose Us Batch Reveal
-    ScrollTrigger.batch('.why-card', {
-      onEnter: batch => gsap.to(batch, {
-        opacity: 1,
-        y: 0,
-        stagger: 0.15,
-        duration: 0.8,
-        ease: 'power2.out',
-        overwrite: true
-      }),
-      onLeaveBack: batch => gsap.to(batch, {
-        opacity: 0,
-        y: 40,
-        duration: 0.4,
-        overwrite: true
-      }),
-      start: 'top 85%'
-    });
-
-
-
   }
 
 });

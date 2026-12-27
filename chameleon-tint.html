@@ -14,11 +14,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=20261219">
+  <link rel="stylesheet" href="/styles.css?v=20261227">
   <link rel="canonical" href="https://www.fgtwmotors.com/chameleon-tint">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FGTW Motors">
@@ -116,9 +116,6 @@
 
 <body class="light-theme">
 
-  <!-- Background Ambient Glow Effects -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
 
   <!-- Navigation Header -->
   <header class="site-header" id="navbar">
@@ -139,7 +136,7 @@
                   <a href="/paintless-dent-repair">Paintless Dent Repair (PDR)</a>
                   <a href="/hailstorm-specialist">Hailstorm Specialist</a>
 
-                  <span class="dropdown-heading" style="margin-top: 0.8rem;">Paint Protection & Finish</span>
+                  <span class="dropdown-heading">Paint Protection & Finish</span>
                   <a href="/paint-correction">Paint Correction</a>
                   <a href="/ceramic-coating">Ceramic Coating</a>
                   <a href="/paint-protection-film">Paint Protection Film (PPF)</a>
@@ -178,9 +175,9 @@
       <div class="header-actions">
         <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="CHAMELEON TINT">
           <span>Get a Free Quote</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </button>
-        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span>
           <span></span>
           <span></span>
@@ -190,10 +187,10 @@
   </header>
 
   <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-header">
       <img src="/assets/logo.png" alt="FGTW Motors" class="drawer-logo">
-      <button class="close-drawer" id="closeDrawerBtn">&times;</button>
+      <button class="close-drawer" id="closeDrawerBtn" aria-label="Close menu">&times;</button>
     </div>
     <ul class="drawer-links">
       <li><a href="/" class="drawer-link">Home</a></li>
@@ -210,12 +207,12 @@
     <!-- Dedicated Service Hero Section -->
     <section class="services-hero-section">
       <div class="container services-hero-content">
-        <div class="breadcrumb-nav" style="justify-content: center;">
+        <div class="breadcrumb-nav">
           <a href="/">Home</a>
           <span>/</span>
           <a href="/services">Services</a>
           <span>/</span>
-          <span>CHAMELEON TINT</span>
+          <span>Chameleon Tint</span>
         </div>
 
         <h1 class="services-hero-title">CHAMELEON TINT IN NEW MALDEN</h1>
@@ -224,14 +221,14 @@
           Our Chameleon Tint offers an innovative  solution for your vehicle&#x27;s windows, combining privacy with an extraordinary visual effect.
         </p>
 
-        <div style="display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap;">
+        <div class="button-row">
           <button class="btn btn-primary btn-arrow-pill btn-lg open-booking-btn" data-service="CHAMELEON TINT">
             <span>Book This Service</span>
-            <span class="arrow-circle">→</span>
+            <span class="arrow" aria-hidden="true">→</span>
           </button>
           <a href="#overview" class="btn btn-translucent btn-arrow-pill btn-lg">
             <span>Explore Details</span>
-            <span class="arrow-circle">↓</span>
+            <span class="arrow" aria-hidden="true">↓</span>
           </a>
         </div>
       </div>
@@ -240,7 +237,7 @@
     <!-- Main Content & Sticky Contact Card Layout -->
     <section class="section-padding" id="overview">
       <div class="container">
-        <div class="service-detail-layout" style="display: grid; grid-template-columns: 1fr 340px; gap: 2.5rem; align-items: start;">
+        <div class="service-detail-layout">
           
           <!-- Left Column: Main Overview & Photo Placeholder -->
           <div class="service-main-content">
@@ -250,58 +247,56 @@
             </div>
 
             <!-- CSV Post Body Content -->
-            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2.5rem; box-shadow: var(--shadow-card);">
-              <p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Our Chameleon Tint Service offers an innovative and stylish solution for your vehicle's windows, combining privacy with an extraordinary visual effect. This unique tinting option shifts colour based on the viewing angle and lighting conditions, providing your vehicle with a dynamic and eye-catching appearance. Beyond its striking aesthetic appeal, the chameleon tint also offers functional benefits, including UV protection, glare reduction, and enhanced privacy. Perfect for those seeking to stand out on the road while enjoying the practical advantages of traditional window tinting.</p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<h3 style="color: var(--text-dark); font-size: 1.5rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;">KEY FEATURES:</h3>
-<ul style="margin-bottom: 1.75rem; padding-left: 1.5rem;" style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Dynamic Colour-Shifting Effect</strong>: Experience the cutting-edge in window tint technology with our chameleon tint. Watch as your windows subtly change colours, creating a captivating visual effect that sets your &nbsp;vehicle apart from the rest.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Enhanced UV Protection</strong>: Protect yourself and your car's interior from harmful UV rays. Our chameleon tint blocks out a significant portion of these damaging rays, reducing the risk of skin damage and preventing your vehicle's upholstery from fading.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Improved Privacy and Security</strong>: Like traditional tints, our chameleon option provides an added layer of privacy, making it difficult for outsiders to see inside your vehicle. This feature not only enhances your comfort but also adds a level of security for your belongings.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Glare Reduction for Safer Driving</strong>: Reduce glare from the sun and headlights, making driving more comfortable and safer. The chameleon tint helps to minimize eye strain during both day and night, enhancing your driving experience.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Durable and Long-Lasting</strong>: Our high-quality chameleon tints are designed to withstand the elements, resisting peeling, bubbling, and fading over time. Enjoy the vibrant, colour-shifting effects for years to come with minimal maintenance.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Professional Installation</strong>: Our skilled technicians ensure a flawless application, free from bubbles and imperfections. We take pride in our meticulous attention to detail, guaranteeing a smooth finish that complements the unique aesthetics of your vehicle.</p></li>
+            <div class="service-article">
+              <p>Our Chameleon Tint Service offers an innovative and stylish solution for your vehicle's windows, combining privacy with an extraordinary visual effect. This unique tinting option shifts colour based on the viewing angle and lighting conditions, providing your vehicle with a dynamic and eye-catching appearance. Beyond its striking aesthetic appeal, the chameleon tint also offers functional benefits, including UV protection, glare reduction, and enhanced privacy. Perfect for those seeking to stand out on the road while enjoying the practical advantages of traditional window tinting.</p>
+<h3>KEY FEATURES:</h3>
+<ul>
+  <li><p><strong>Dynamic Colour-Shifting Effect</strong>: Experience the cutting-edge in window tint technology with our chameleon tint. Watch as your windows subtly change colours, creating a captivating visual effect that sets your &nbsp;vehicle apart from the rest.</p></li>
+  <li><p><strong>Enhanced UV Protection</strong>: Protect yourself and your car's interior from harmful UV rays. Our chameleon tint blocks out a significant portion of these damaging rays, reducing the risk of skin damage and preventing your vehicle's upholstery from fading.</p></li>
+  <li><p><strong>Improved Privacy and Security</strong>: Like traditional tints, our chameleon option provides an added layer of privacy, making it difficult for outsiders to see inside your vehicle. This feature not only enhances your comfort but also adds a level of security for your belongings.</p></li>
+  <li><p><strong>Glare Reduction for Safer Driving</strong>: Reduce glare from the sun and headlights, making driving more comfortable and safer. The chameleon tint helps to minimize eye strain during both day and night, enhancing your driving experience.</p></li>
+  <li><p><strong>Durable and Long-Lasting</strong>: Our high-quality chameleon tints are designed to withstand the elements, resisting peeling, bubbling, and fading over time. Enjoy the vibrant, colour-shifting effects for years to come with minimal maintenance.</p></li>
+  <li><p><strong>Professional Installation</strong>: Our skilled technicians ensure a flawless application, free from bubbles and imperfections. We take pride in our meticulous attention to detail, guaranteeing a smooth finish that complements the unique aesthetics of your vehicle.</p></li>
 </ul>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Elevate your vehicle's style and enjoy the functional benefits of traditional tinting with our Chameleon Tint Service. Perfect for those looking to make a statement on the road, this service combines innovative aesthetics with practical advantages. Contact us today to transform your vehicle with this unique, eye-catching option.</p>
+<p>Elevate your vehicle's style and enjoy the functional benefits of traditional tinting with our Chameleon Tint Service. Perfect for those looking to make a statement on the road, this service combines innovative aesthetics with practical advantages. Contact us today to transform your vehicle with this unique, eye-catching option.</p>
             </div>
           </div>
 
           <!-- Right Column: Sticky Contact Us Card -->
-          <aside class="service-sidebar" style="position: sticky; top: 110px;">
-            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2rem; box-shadow: var(--shadow-card);">
-              <span class="card-badge highlight" style="position: static; display: inline-block; margin-bottom: 1rem;">GET IN TOUCH</span>
-              <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.75rem; font-family: var(--font-heading); text-transform: uppercase;">CONTACT FGTW MOTORS</h3>
-              <p style="color: var(--text-dark-muted); font-size: 0.92rem; line-height: 1.55; margin-bottom: 1.5rem;">
+          <aside class="service-sidebar">
+            <div class="sidebar-card">
+              <span class="card-badge highlight">GET IN TOUCH</span>
+              <h3>CONTACT FGTW MOTORS</h3>
+              <p>
                 Speak directly with our technicians or send vehicle photos for a fast price estimate.
               </p>
               
-              <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem 0; display: flex; flex-direction: column; gap: 1.1rem;">
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">📞</span>
+              <ul class="sidebar-details">
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Call / WhatsApp</strong>
-                    <a href="https://wa.me/447724355082" target="_blank" style="color: var(--color-primary); font-weight: 700; text-decoration: none; font-size: 1.05rem;">07724 355082</a>
+                    <strong>Call / WhatsApp</strong>
+                    <a href="https://wa.me/447724355082" target="_blank">07724 355082</a>
                   </div>
                 </li>
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">📍</span>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Workshop Location</strong>
-                    <span style="color: var(--text-dark); font-size: 0.9rem; font-weight: 600;">114 Burlington Rd, New Malden KT3 4NS</span>
+                    <strong>Workshop Location</strong>
+                    <span>114 Burlington Rd, New Malden KT3 4NS</span>
                   </div>
                 </li>
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">🕒</span>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#clock"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Studio Hours</strong>
-                    <span style="color: var(--text-dark-muted); font-size: 0.85rem; font-weight: 500;">Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 5:00 PM</span>
+                    <strong>Studio Hours</strong>
+                    <span>Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 5:00 PM</span>
                   </div>
                 </li>
               </ul>
 
-              <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block" style="text-align: center; display: block; text-decoration: none;">
-                💬 Contact Now
+              <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block">
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chat"/></svg> Contact Now
               </a>
             </div>
           </aside>
@@ -312,58 +307,41 @@
 
     
     <!-- FAQ Section -->
-    <section class="section-padding testimonials-section" id="faqs" style="background: #ffffff; border-top: 1px solid var(--border-light);">
-      <div class="container" style="max-width: 900px;">
+    <section class="section-padding faq-section" id="faqs">
+      <div class="container container-narrow">
         <div class="section-header text-center">
-          <span class="section-subtitle">FREQUENTLY ASKED QUESTIONS</span>
           <h2 class="section-title">CHAMELEON TINT FAQs</h2>
           <p class="section-description">Key answers to common questions about our chameleon tint service.</p>
         </div>
 
-        <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+        <div class="faq-list">
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q1.</span> HOW DOES THE CHAMELEON TINT CHANGE COLORS?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              The chameleon tint possesses special properties that allow it to change colour based on the angle of light and the perspective from which it&#x27;s viewed. This colour shift effect is achieved through a unique layering of materials within the tint film, creating a dynamic spectrum of colours that enhance the aesthetic appeal of your vehicle.
-            </p>
-          </div>
+          <details class="faq-item" open>
+            <summary><h3>How does the chameleon tint change colors?</h3></summary>
+            <p>The chameleon tint possesses special properties that allow it to change colour based on the angle of light and the perspective from which it&#x27;s viewed. This colour shift effect is achieved through a unique layering of materials within the tint film, creating a dynamic spectrum of colours that enhance the aesthetic appeal of your vehicle.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q2.</span> IS THE CHAMELEON TINT LEGAL?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              In the UK the front windscreen must let at least 75% of light through and the front side windows at least 70%, and this applies to chameleon film too. We&#x27;ll advise which chameleon films meet these limits for your car before fitting, so your tint stays road legal.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>Is the chameleon tint legal?</h3></summary>
+            <p>In the UK the front windscreen must let at least 75% of light through and the front side windows at least 70%, and this applies to chameleon film too. We&#x27;ll advise which chameleon films meet these limits for your car before fitting, so your tint stays road legal.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q3.</span> WILL THE CHAMELEON TINT AFFECT MY VISIBILITY WHILE DRIVING?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              Our chameleon tint is designed to enhance your driving experience by reducing glare and blocking harmful UV rays without significantly affecting visibility from the inside. However, visibility can vary depending on the specific colour and lighting conditions. We prioritise safety and ensure that our tints meet standards for clear visibility.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>Will the chameleon tint affect my visibility while driving?</h3></summary>
+            <p>Our chameleon tint is designed to enhance your driving experience by reducing glare and blocking harmful UV rays without significantly affecting visibility from the inside. However, visibility can vary depending on the specific colour and lighting conditions. We prioritise safety and ensure that our tints meet standards for clear visibility.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q4.</span> HOW LONG DOES THE CHAMELEON TINT LAST?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              Our high-quality chameleon tint is built to last, featuring UV protection and resistance to peeling, bubbling, and fading. With proper care and maintenance, you can expect to enjoy the vibrant, colour-shifting effects for many years. The lifespan can vary, but typically, our chameleon tint can maintain its aesthetic appeal and functionality for an extended period, comparable to traditional high-quality tints.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>How long does the chameleon tint last?</h3></summary>
+            <p>Our high-quality chameleon tint is built to last, featuring UV protection and resistance to peeling, bubbling, and fading. With proper care and maintenance, you can expect to enjoy the vibrant, colour-shifting effects for many years. The lifespan can vary, but typically, our chameleon tint can maintain its aesthetic appeal and functionality for an extended period, comparable to traditional high-quality tints.</p>
+          </details>
           
         </div>
       </div>
     </section>
 
     <!-- 3 Related / Similar Services Section -->
-    <section class="section-padding" style="background: #f8f9fa; border-top: 1px solid var(--border-light);">
+    <section class="section-padding section-alt">
       <div class="container">
         <div class="section-header text-center">
           <span class="section-subtitle">EXPLORE SIMILAR OPTIONS</span>
@@ -374,49 +352,40 @@
 
           <!-- STAR LIGHT Card -->
           <div class="service-card" data-category="custom">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Bespoke & Styling</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/star-light"><img src="/assets/starlight.jpg" alt="Star Light Headliner" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/star-light" style="color: inherit; text-decoration: none;">STAR LIGHT</a></h3>
+            <h3 class="card-title"><a href="/star-light">STAR LIGHT</a></h3>
             <p class="card-text">Enhance your driving experience with our Car Interior Star Light — the perfect way to add a touch of luxury.</p>
             
             <div class="card-footer">
-              <a href="/star-light" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/star-light" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
 
           <!-- WINDOW TINT Card -->
           <div class="service-card" data-category="custom">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Bespoke & Styling</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/window-tint"><img src="/assets/services/window_tint.jpg" alt="Window Tinting" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/window-tint" style="color: inherit; text-decoration: none;">WINDOW TINT</a></h3>
+            <h3 class="card-title"><a href="/window-tint">WINDOW TINT</a></h3>
             <p class="card-text">Our Window Tinting Service offers both aesthetic appeal and functional benefits for your vehicle.</p>
             
             <div class="card-footer">
-              <a href="/window-tint" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/window-tint" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
 
           <!-- PARKING SENSORS Card -->
           <div class="service-card" data-category="custom">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Bespoke & Styling</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/parking-sensors"><img src="/assets/services/parking_sensors.jpg" alt="Parking Sensors Installation" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/parking-sensors" style="color: inherit; text-decoration: none;">PARKING SENSORS</a></h3>
+            <h3 class="card-title"><a href="/parking-sensors">PARKING SENSORS</a></h3>
             <p class="card-text">Make parking safer and easier with our professional Parking Sensors Installation.</p>
             
             <div class="card-footer">
-              <a href="/parking-sensors" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/parking-sensors" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
@@ -424,18 +393,18 @@
     </section>
 
     <!-- View All 19 Services Catalog Callout Banner -->
-    <section class="section-padding" style="text-align: center; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff;">
-      <div class="container" style="max-width: 850px;">
-        <span class="section-subtitle" style="color: var(--color-primary);">COMPLETE AUTO CARE CATALOG</span>
-        <h2 style="font-size: 2.4rem; color: #ffffff; text-transform: uppercase; margin-bottom: 1.25rem; font-family: var(--font-display);">
+    <section class="section-padding catalog-cta">
+      <div class="container container-narrow">
+        <span class="section-subtitle">COMPLETE AUTO CARE CATALOG</span>
+        <h2 class="section-title">
           LOOKING FOR MORE AUTO CARE OPTIONS?
         </h2>
-        <p style="color: var(--text-grey-light); font-size: 1.1rem; line-height: 1.6; margin-bottom: 2.25rem;">
+        <p class="section-description">
           Discover our full range of 19 specialist detailing, Paintless Dent Repair (PDR), 9H ceramic coatings, and bespoke interior styling services.
         </p>
-        <a href="/services" class="btn btn-primary btn-arrow-pill btn-lg" style="text-decoration: none; display: inline-flex;">
+        <a href="/services" class="btn btn-primary btn-arrow-pill btn-lg">
           <span>View All 19 Services Catalog</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
       </div>
     </section>
@@ -443,16 +412,16 @@
 
   <!-- Modal Booking Overlay -->
   <div class="modal-overlay" id="bookingModal">
-    <div class="modal-card">
-      <button class="modal-close" id="closeModalBtn">&times;</button>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" tabindex="-1">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
       <div class="modal-header">
-        <h2>Book CHAMELEON TINT</h2>
+        <h2 id="bookingModalTitle">Book CHAMELEON TINT</h2>
         <p>Confirm your appointment request. Our team will contact you promptly.</p>
       </div>
       <form id="modalForm">
         <div class="form-group">
           <label for="modalService">Selected Service</label>
-          <input type="text" id="modalService" value="CHAMELEON TINT" readonly style="background-color: #f1f5f9; font-weight: 600;">
+          <input type="text" id="modalService" value="CHAMELEON TINT" readonly>
         </div>
         <div class="form-row">
           <div class="form-group col-6">
@@ -520,7 +489,7 @@
   </footer>
 
   <!-- Script -->
-  <script src="/script.js?v=20261219" defer></script>
+  <script src="/script.js?v=20261227" defer></script>
 </body>
 
 </html>

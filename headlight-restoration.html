@@ -14,11 +14,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=20261219">
+  <link rel="stylesheet" href="/styles.css?v=20261227">
   <link rel="canonical" href="https://www.fgtwmotors.com/headlight-restoration">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FGTW Motors">
@@ -116,9 +116,6 @@
 
 <body class="light-theme">
 
-  <!-- Background Ambient Glow Effects -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
 
   <!-- Navigation Header -->
   <header class="site-header" id="navbar">
@@ -139,7 +136,7 @@
                   <a href="/paintless-dent-repair">Paintless Dent Repair (PDR)</a>
                   <a href="/hailstorm-specialist">Hailstorm Specialist</a>
 
-                  <span class="dropdown-heading" style="margin-top: 0.8rem;">Paint Protection & Finish</span>
+                  <span class="dropdown-heading">Paint Protection & Finish</span>
                   <a href="/paint-correction">Paint Correction</a>
                   <a href="/ceramic-coating">Ceramic Coating</a>
                   <a href="/paint-protection-film">Paint Protection Film (PPF)</a>
@@ -178,9 +175,9 @@
       <div class="header-actions">
         <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="HEADLIGHT RESTORATION">
           <span>Get a Free Quote</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </button>
-        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span>
           <span></span>
           <span></span>
@@ -190,10 +187,10 @@
   </header>
 
   <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-header">
       <img src="/assets/logo.png" alt="FGTW Motors" class="drawer-logo">
-      <button class="close-drawer" id="closeDrawerBtn">&times;</button>
+      <button class="close-drawer" id="closeDrawerBtn" aria-label="Close menu">&times;</button>
     </div>
     <ul class="drawer-links">
       <li><a href="/" class="drawer-link">Home</a></li>
@@ -210,12 +207,12 @@
     <!-- Dedicated Service Hero Section -->
     <section class="services-hero-section">
       <div class="container services-hero-content">
-        <div class="breadcrumb-nav" style="justify-content: center;">
+        <div class="breadcrumb-nav">
           <a href="/">Home</a>
           <span>/</span>
           <a href="/services">Services</a>
           <span>/</span>
-          <span>HEADLIGHT RESTORATION</span>
+          <span>Headlight Restoration</span>
         </div>
 
         <h1 class="services-hero-title">HEADLIGHT RESTORATION IN NEW MALDEN</h1>
@@ -224,14 +221,14 @@
           Elevate the safety and appearance of your vehicle with our expert Headlight Restoration Service.
         </p>
 
-        <div style="display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap;">
+        <div class="button-row">
           <button class="btn btn-primary btn-arrow-pill btn-lg open-booking-btn" data-service="HEADLIGHT RESTORATION">
             <span>Book This Service</span>
-            <span class="arrow-circle">→</span>
+            <span class="arrow" aria-hidden="true">→</span>
           </button>
           <a href="#overview" class="btn btn-translucent btn-arrow-pill btn-lg">
             <span>Explore Details</span>
-            <span class="arrow-circle">↓</span>
+            <span class="arrow" aria-hidden="true">↓</span>
           </a>
         </div>
       </div>
@@ -240,7 +237,7 @@
     <!-- Main Content & Sticky Contact Card Layout -->
     <section class="section-padding" id="overview">
       <div class="container">
-        <div class="service-detail-layout" style="display: grid; grid-template-columns: 1fr 340px; gap: 2.5rem; align-items: start;">
+        <div class="service-detail-layout">
           
           <!-- Left Column: Main Overview & Photo Placeholder -->
           <div class="service-main-content">
@@ -250,56 +247,55 @@
             </div>
 
             <!-- CSV Post Body Content -->
-            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2.5rem; box-shadow: var(--shadow-card);">
-              <p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Elevate the safety and appearance of your vehicle with our expert Headlight Restoration Service. Don't let dim and foggy headlights compromise your visibility and the look of your car. Contact us today to schedule your headlight restoration and enjoy clear, bright headlights that enhance your night-time driving experience.</p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<h3 style="color: var(--text-dark); font-size: 1.5rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;">KEY FEATURES:</h3>
-<ul style="margin-bottom: 1.75rem; padding-left: 1.5rem;" style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Enhanced &nbsp;Visibility and Safety</strong>: Restoring your headlights improves the brightness and effectiveness of your light output, significantly enhancing night-time visibility and safety. Clear headlights allow for better illumination of the road ahead, reducing the risk of accidents in low-light conditions.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>UV Protection and Durability</strong>: Our restoration process includes the application of a UV-resistant sealant that protects your headlights from future yellowing, hazing, and scratches. This protective coating extends the life of your headlights and maintains &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;clarity over time, ensuring lasting results and durability.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Aesthetic Improvement</strong>: Cloudy, yellowed headlights can make even the most well-kept vehicle look neglected. Our Headlight Restoration Service restores the clear, bright appearance of your headlights, instantly improving the aesthetic appeal of your vehicle and making it look newer and more attractive.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Cost-Effective Solution</strong>: Replacing headlights can be expensive, especially for modern vehicles with advanced lighting systems. Restoration offers a cost-effective alternative to replacement, providing similar improvements in appearance and functionality at a fraction of the cost.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Professional Quality</strong>: Our skilled technicians use professional-grade products and techniques to restore your headlights. We carefully remove oxidation, polish away scratches, and apply a high-quality sealant, ensuring a smooth, clear finish that lasts.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Quick and Convenient</strong>: Our service is designed to be quick and convenient, minimizing downtime for your vehicle. In just a short visit, you can enhance the safety, functionality, and appearance of your car with long-lasting results.</p></li>
+            <div class="service-article">
+              <p>Elevate the safety and appearance of your vehicle with our expert Headlight Restoration Service. Don't let dim and foggy headlights compromise your visibility and the look of your car. Contact us today to schedule your headlight restoration and enjoy clear, bright headlights that enhance your night-time driving experience.</p>
+<h3>KEY FEATURES:</h3>
+<ul>
+  <li><p><strong>Enhanced &nbsp;Visibility and Safety</strong>: Restoring your headlights improves the brightness and effectiveness of your light output, significantly enhancing night-time visibility and safety. Clear headlights allow for better illumination of the road ahead, reducing the risk of accidents in low-light conditions.</p></li>
+  <li><p><strong>UV Protection and Durability</strong>: Our restoration process includes the application of a UV-resistant sealant that protects your headlights from future yellowing, hazing, and scratches. This protective coating extends the life of your headlights and maintains &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;clarity over time, ensuring lasting results and durability.</p></li>
+  <li><p><strong>Aesthetic Improvement</strong>: Cloudy, yellowed headlights can make even the most well-kept vehicle look neglected. Our Headlight Restoration Service restores the clear, bright appearance of your headlights, instantly improving the aesthetic appeal of your vehicle and making it look newer and more attractive.</p></li>
+  <li><p><strong>Cost-Effective Solution</strong>: Replacing headlights can be expensive, especially for modern vehicles with advanced lighting systems. Restoration offers a cost-effective alternative to replacement, providing similar improvements in appearance and functionality at a fraction of the cost.</p></li>
+  <li><p><strong>Professional Quality</strong>: Our skilled technicians use professional-grade products and techniques to restore your headlights. We carefully remove oxidation, polish away scratches, and apply a high-quality sealant, ensuring a smooth, clear finish that lasts.</p></li>
+  <li><p><strong>Quick and Convenient</strong>: Our service is designed to be quick and convenient, minimizing downtime for your vehicle. In just a short visit, you can enhance the safety, functionality, and appearance of your car with long-lasting results.</p></li>
 </ul>
             </div>
           </div>
 
           <!-- Right Column: Sticky Contact Us Card -->
-          <aside class="service-sidebar" style="position: sticky; top: 110px;">
-            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2rem; box-shadow: var(--shadow-card);">
-              <span class="card-badge highlight" style="position: static; display: inline-block; margin-bottom: 1rem;">GET IN TOUCH</span>
-              <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.75rem; font-family: var(--font-heading); text-transform: uppercase;">CONTACT FGTW MOTORS</h3>
-              <p style="color: var(--text-dark-muted); font-size: 0.92rem; line-height: 1.55; margin-bottom: 1.5rem;">
+          <aside class="service-sidebar">
+            <div class="sidebar-card">
+              <span class="card-badge highlight">GET IN TOUCH</span>
+              <h3>CONTACT FGTW MOTORS</h3>
+              <p>
                 Speak directly with our technicians or send vehicle photos for a fast price estimate.
               </p>
               
-              <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem 0; display: flex; flex-direction: column; gap: 1.1rem;">
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">📞</span>
+              <ul class="sidebar-details">
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Call / WhatsApp</strong>
-                    <a href="https://wa.me/447724355082" target="_blank" style="color: var(--color-primary); font-weight: 700; text-decoration: none; font-size: 1.05rem;">07724 355082</a>
+                    <strong>Call / WhatsApp</strong>
+                    <a href="https://wa.me/447724355082" target="_blank">07724 355082</a>
                   </div>
                 </li>
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">📍</span>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Workshop Location</strong>
-                    <span style="color: var(--text-dark); font-size: 0.9rem; font-weight: 600;">114 Burlington Rd, New Malden KT3 4NS</span>
+                    <strong>Workshop Location</strong>
+                    <span>114 Burlington Rd, New Malden KT3 4NS</span>
                   </div>
                 </li>
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">🕒</span>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#clock"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Studio Hours</strong>
-                    <span style="color: var(--text-dark-muted); font-size: 0.85rem; font-weight: 500;">Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 5:00 PM</span>
+                    <strong>Studio Hours</strong>
+                    <span>Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 5:00 PM</span>
                   </div>
                 </li>
               </ul>
 
-              <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block" style="text-align: center; display: block; text-decoration: none;">
-                💬 Contact Now
+              <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block">
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chat"/></svg> Contact Now
               </a>
             </div>
           </aside>
@@ -310,58 +306,41 @@
 
     
     <!-- FAQ Section -->
-    <section class="section-padding testimonials-section" id="faqs" style="background: #ffffff; border-top: 1px solid var(--border-light);">
-      <div class="container" style="max-width: 900px;">
+    <section class="section-padding faq-section" id="faqs">
+      <div class="container container-narrow">
         <div class="section-header text-center">
-          <span class="section-subtitle">FREQUENTLY ASKED QUESTIONS</span>
           <h2 class="section-title">HEADLIGHT RESTORATION FAQs</h2>
           <p class="section-description">Key answers to common questions about our headlight restoration service.</p>
         </div>
 
-        <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+        <div class="faq-list">
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q1.</span> WHAT IS HEADLIGHT RESTORATION AND WHY IS IT NECESSARY?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              Headlight restoration is the process of cleaning, sanding, and polishing the vehicle&#x27;s headlight lenses to remove oxidation, cloudiness, and scratches. Over time, exposure to UV light, weather, and road debris can degrade the clarity of the headlights, causing them to become yellowed or foggy. This not only diminishes the appearance of the vehicle but also reduces the effectiveness of the headlights, potentially compromising safety. Restoration improves both visibility and the vehicle&#x27;s aesthetic appeal.
-            </p>
-          </div>
+          <details class="faq-item" open>
+            <summary><h3>What is headlight restoration and why is it necessary?</h3></summary>
+            <p>Headlight restoration is the process of cleaning, sanding, and polishing the vehicle&#x27;s headlight lenses to remove oxidation, cloudiness, and scratches. Over time, exposure to UV light, weather, and road debris can degrade the clarity of the headlights, causing them to become yellowed or foggy. This not only diminishes the appearance of the vehicle but also reduces the effectiveness of the headlights, potentially compromising safety. Restoration improves both visibility and the vehicle&#x27;s aesthetic appeal.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q2.</span> HOW IS HEADLIGHT RESTORATION PERFORMED?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              Headlight restoration typically involves several steps: cleaning the headlight surface to remove any superficial dirt and debris, sanding the lens to remove oxidation and smooth out scratches, polishing the lens to restore clarity and shine, and finally applying a sealant or UV protection coat to protect the lens from future damage. The specific techniques and products used can vary depending on the condition of the headlights and the restoration method chosen.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>How is headlight restoration performed?</h3></summary>
+            <p>Headlight restoration typically involves several steps: cleaning the headlight surface to remove any superficial dirt and debris, sanding the lens to remove oxidation and smooth out scratches, polishing the lens to restore clarity and shine, and finally applying a sealant or UV protection coat to protect the lens from future damage. The specific techniques and products used can vary depending on the condition of the headlights and the restoration method chosen.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q3.</span> HOW LONG DOES HEADLIGHT RESTORATION LAST?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              The longevity of a headlight restoration can vary based on the quality of the restoration process and the protective measures taken afterward. Generally, a professional headlight restoration can last from 1 to 3 years. To extend the life of the restoration, it&#x27;s recommended to regularly clean the headlights and apply a UV protective sealant periodically, which helps to prevent re-oxidation and maintain clarity.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>How long does headlight restoration last?</h3></summary>
+            <p>The longevity of a headlight restoration can vary based on the quality of the restoration process and the protective measures taken afterward. Generally, a professional headlight restoration can last from 1 to 3 years. To extend the life of the restoration, it&#x27;s recommended to regularly clean the headlights and apply a UV protective sealant periodically, which helps to prevent re-oxidation and maintain clarity.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q4.</span> CAN I PERFORM HEADLIGHT RESTORATION MYSELF, OR SHOULD I HIRE A PROFESSIONAL?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              While there are DIY headlight restoration kits available on the market, the quality and durability of the results can vary. Professional headlight restoration services have the tools, expertise, and high-quality materials to achieve more lasting and visually superior outcomes. If the headlights are severely oxidised or damaged, it&#x27;s recommended to seek professional help to ensure the restoration is done safely and effectively, without causing further damage to the lens or the vehicle.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>Can I perform headlight restoration myself, or should I hire a professional?</h3></summary>
+            <p>While there are DIY headlight restoration kits available on the market, the quality and durability of the results can vary. Professional headlight restoration services have the tools, expertise, and high-quality materials to achieve more lasting and visually superior outcomes. If the headlights are severely oxidised or damaged, it&#x27;s recommended to seek professional help to ensure the restoration is done safely and effectively, without causing further damage to the lens or the vehicle.</p>
+          </details>
           
         </div>
       </div>
     </section>
 
     <!-- 3 Related / Similar Services Section -->
-    <section class="section-padding" style="background: #f8f9fa; border-top: 1px solid var(--border-light);">
+    <section class="section-padding section-alt">
       <div class="container">
         <div class="section-header text-center">
           <span class="section-subtitle">EXPLORE SIMILAR OPTIONS</span>
@@ -372,49 +351,40 @@
 
           <!-- PAINT CORRECTION Card -->
           <div class="service-card" data-category="correction">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Correction & Protection</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/paint-correction"><img src="/assets/paint_correction.jpg" alt="Paint Correction" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/paint-correction" style="color: inherit; text-decoration: none;">PAINT CORRECTION</a></h3>
+            <h3 class="card-title"><a href="/paint-correction">PAINT CORRECTION</a></h3>
             <p class="card-text">Elevate the appearance of your vehicle with our premier Machine Polishing Service. </p>
             
             <div class="card-footer">
-              <a href="/paint-correction" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/paint-correction" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
 
           <!-- CERAMIC COATING Card -->
           <div class="service-card" data-category="correction">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Correction & Protection</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/ceramic-coating"><img src="/assets/services/ceramic_coating.jpg" alt="Ceramic Coating" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/ceramic-coating" style="color: inherit; text-decoration: none;">CERAMIC COATING</a></h3>
+            <h3 class="card-title"><a href="/ceramic-coating">CERAMIC COATING</a></h3>
             <p class="card-text">Our Ceramic coating provides an advanced level of protection for your vehicle's paintwork. </p>
             
             <div class="card-footer">
-              <a href="/ceramic-coating" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/ceramic-coating" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
 
           <!-- PAINT PROTECTION FILM Card -->
           <div class="service-card" data-category="correction">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Correction & Protection</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/paint-protection-film"><img src="/assets/services/ppf.jpg" alt="Paint Protection Film (PPF)" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/paint-protection-film" style="color: inherit; text-decoration: none;">PAINT PROTECTION FILM</a></h3>
+            <h3 class="card-title"><a href="/paint-protection-film">PAINT PROTECTION FILM</a></h3>
             <p class="card-text">Our Paint Protection Film service offers an effective solution to safeguard your vehicle's paintwork.</p>
             
             <div class="card-footer">
-              <a href="/paint-protection-film" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/paint-protection-film" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
@@ -422,18 +392,18 @@
     </section>
 
     <!-- View All 19 Services Catalog Callout Banner -->
-    <section class="section-padding" style="text-align: center; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff;">
-      <div class="container" style="max-width: 850px;">
-        <span class="section-subtitle" style="color: var(--color-primary);">COMPLETE AUTO CARE CATALOG</span>
-        <h2 style="font-size: 2.4rem; color: #ffffff; text-transform: uppercase; margin-bottom: 1.25rem; font-family: var(--font-display);">
+    <section class="section-padding catalog-cta">
+      <div class="container container-narrow">
+        <span class="section-subtitle">COMPLETE AUTO CARE CATALOG</span>
+        <h2 class="section-title">
           LOOKING FOR MORE AUTO CARE OPTIONS?
         </h2>
-        <p style="color: var(--text-grey-light); font-size: 1.1rem; line-height: 1.6; margin-bottom: 2.25rem;">
+        <p class="section-description">
           Discover our full range of 19 specialist detailing, Paintless Dent Repair (PDR), 9H ceramic coatings, and bespoke interior styling services.
         </p>
-        <a href="/services" class="btn btn-primary btn-arrow-pill btn-lg" style="text-decoration: none; display: inline-flex;">
+        <a href="/services" class="btn btn-primary btn-arrow-pill btn-lg">
           <span>View All 19 Services Catalog</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
       </div>
     </section>
@@ -441,16 +411,16 @@
 
   <!-- Modal Booking Overlay -->
   <div class="modal-overlay" id="bookingModal">
-    <div class="modal-card">
-      <button class="modal-close" id="closeModalBtn">&times;</button>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" tabindex="-1">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
       <div class="modal-header">
-        <h2>Book HEADLIGHT RESTORATION</h2>
+        <h2 id="bookingModalTitle">Book HEADLIGHT RESTORATION</h2>
         <p>Confirm your appointment request. Our team will contact you promptly.</p>
       </div>
       <form id="modalForm">
         <div class="form-group">
           <label for="modalService">Selected Service</label>
-          <input type="text" id="modalService" value="HEADLIGHT RESTORATION" readonly style="background-color: #f1f5f9; font-weight: 600;">
+          <input type="text" id="modalService" value="HEADLIGHT RESTORATION" readonly>
         </div>
         <div class="form-row">
           <div class="form-group col-6">
@@ -518,7 +488,7 @@
   </footer>
 
   <!-- Script -->
-  <script src="/script.js?v=20261219" defer></script>
+  <script src="/script.js?v=20261227" defer></script>
 </body>
 
 </html>
