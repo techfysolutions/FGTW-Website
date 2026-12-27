@@ -14,11 +14,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=20261219">
+  <link rel="stylesheet" href="/styles.css?v=20261227">
   <link rel="canonical" href="https://www.fgtwmotors.com/about">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FGTW Motors">
@@ -62,9 +62,6 @@
 
 <body class="light-theme">
 
-  <!-- Background Ambient Glow Effects -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
 
   <!-- Navigation Header -->
   <header class="site-header" id="navbar">
@@ -85,7 +82,7 @@
                   <a href="/paintless-dent-repair">Paintless Dent Repair (PDR)</a>
                   <a href="/hailstorm-specialist">Hailstorm Specialist</a>
 
-                  <span class="dropdown-heading" style="margin-top: 0.8rem;">Paint Protection & Finish</span>
+                  <span class="dropdown-heading">Paint Protection & Finish</span>
                   <a href="/paint-correction">Paint Correction</a>
                   <a href="/ceramic-coating">Ceramic Coating</a>
                   <a href="/paint-protection-film">Paint Protection Film (PPF)</a>
@@ -124,9 +121,9 @@
       <div class="header-actions">
         <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="General Consultation">
           <span>Get a Free Quote</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </button>
-        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span>
           <span></span>
           <span></span>
@@ -136,10 +133,10 @@
   </header>
 
   <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-header">
       <img src="/assets/logo.png" alt="FGTW Motors" class="drawer-logo">
-      <button class="close-drawer" id="closeDrawerBtn">&times;</button>
+      <button class="close-drawer" id="closeDrawerBtn" aria-label="Close menu">&times;</button>
     </div>
     <ul class="drawer-links">
       <li><a href="/" class="drawer-link">Home</a></li>
@@ -170,19 +167,19 @@
           </p>
 
           <div class="about-hero-badges">
-            <div class="about-pill-badge">🛠️ Master PDR Technicians</div>
-            <div class="about-pill-badge">✨ Certified Ceramic Installers</div>
-            <div class="about-pill-badge">⭐ 5-Star Rated Studio</div>
+            <div class="about-pill-badge"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#wrench"/></svg> Master PDR Technicians</div>
+            <div class="about-pill-badge"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#polish"/></svg> Certified Ceramic Installers</div>
+            <div class="about-pill-badge"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#star"/></svg> 5-Star Rated Studio</div>
           </div>
 
           <div class="hero-actions-ref">
             <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="General Consultation">
               <span>Book Consultation</span>
-              <span class="arrow-circle">→</span>
+              <span class="arrow" aria-hidden="true">→</span>
             </button>
             <a href="#story" class="btn btn-translucent btn-arrow-pill">
               <span>Our Story & Mission</span>
-              <span class="arrow-circle">↓</span>
+              <span class="arrow" aria-hidden="true">↓</span>
             </a>
           </div>
         </div>
@@ -210,7 +207,7 @@
 
         <div class="why-grid">
           <div class="why-card">
-            <div class="why-icon">🛠️</div>
+            <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#wrench"/></svg></div>
             <div class="why-body">
               <h3 class="why-title">PROFESSIONAL SERVICE</h3>
               <p class="why-text">Certified PDR and detailing technicians trained to handle everything from daily drivers to rare supercars with surgical precision.</p>
@@ -218,7 +215,7 @@
           </div>
 
           <div class="why-card">
-            <div class="why-icon">⚡</div>
+            <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#bolt"/></svg></div>
             <div class="why-body">
               <h3 class="why-title">HIGH-END EQUIPMENT</h3>
               <p class="why-text">Equipped with specialized LED inspection lighting, clean-room ceramic bays, and cutting-edge PDR tools that eliminate body panel imperfections.</p>
@@ -226,7 +223,7 @@
           </div>
 
           <div class="why-card">
-            <div class="why-icon">🏆</div>
+            <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#award"/></svg></div>
             <div class="why-body">
               <h3 class="why-title">12+ YEARS OF EXPERIENCE</h3>
               <p class="why-text">Over a decade of hands-on perfection across London, restoring original factory paintwork without costly repainting or filler.</p>
@@ -234,7 +231,7 @@
           </div>
 
           <div class="why-card">
-            <div class="why-icon">🤝</div>
+            <div class="why-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#care"/></svg></div>
             <div class="why-body">
               <h3 class="why-title">GUARANTEED SATISFACTION</h3>
               <p class="why-text">Your satisfaction is our top priority. We go the extra mile to ensure your car leaves our studio looking flawless.</p>
@@ -251,7 +248,6 @@
           <div class="owner-image-frame">
             <img src="/assets/studio_workshop.jpg" alt="FGTW Motors Studio Detailing Workshop" class="hero-img" loading="lazy" decoding="async">
             <div class="owner-badge-floating">
-              <span class="badge-icon">📍</span>
               <div class="badge-details">
                 <strong>New Malden Studio Workshop</strong>
                 <span>110-114 Burlington Rd, London KT3 4NS</span>
@@ -266,7 +262,7 @@
             <p class="owner-quote-text">
               Where our journey of excellence in car detailing begins with your vehicle. As car lovers ourselves, we understand the importance of maintaining your car's aesthetics and structural integrity.
             </p>
-            <p class="owner-quote-text" style="font-style: normal; font-size: 0.98rem;">
+            <p class="owner-quote-text">
               Founded with a passion for automotive perfection, FGTW Motors has grown into London's trusted hub for Paintless Dent Repair (PDR), multi-stage paint correction, and ceramic protection. We treat every vehicle entering our doors as if it were our own personal pride and joy.
             </p>
 
@@ -293,9 +289,9 @@
           <p class="section-description">A transparent, hassle-free experience engineered for unmatched quality control from start to finish.</p>
         </div>
 
-        <div class="why-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+        <div class="why-grid">
           <div class="why-card">
-            <span style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.5rem; display: block;">01</span>
+            <span class="step-number">01</span>
             <div class="why-body">
               <h3 class="why-title">BOOKING & CONSULT</h3>
               <p class="why-text">Request a quote online or send photos over WhatsApp. We discuss your vehicle's specific requirements and schedule your appointment.</p>
@@ -303,7 +299,7 @@
           </div>
 
           <div class="why-card">
-            <span style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.5rem; display: block;">02</span>
+            <span class="step-number">02</span>
             <div class="why-body">
               <h3 class="why-title">PRECISION INSPECTION</h3>
               <p class="why-text">Your car undergoes a full multi-point assessment under high-intensity PDR light panels to map out dent patterns or paint defects.</p>
@@ -311,7 +307,7 @@
           </div>
 
           <div class="why-card">
-            <span style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.5rem; display: block;">03</span>
+            <span class="step-number">03</span>
             <div class="why-body">
               <h3 class="why-title">EXPERT EXECUTION</h3>
               <p class="why-text">Using specialized hand tools, paintless dent extraction, or multi-stage machine polishing, we restore your vehicle to factory perfection.</p>
@@ -319,7 +315,7 @@
           </div>
 
           <div class="why-card">
-            <span style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.5rem; display: block;">04</span>
+            <span class="step-number">04</span>
             <div class="why-body">
               <h3 class="why-title">PRISTINE HANDOVER</h3>
               <p class="why-text">Final quality control check, protective sealant application, and a detailed walkaround upon collection with full aftercare guidance.</p>
@@ -332,15 +328,15 @@
     <!-- Satisfaction Promise Banner -->
     <section class="section-padding" id="guarantee">
       <div class="container">
-        <div style="background: #ffffff; border: 1px solid var(--border-light); border-left: 5px solid var(--color-primary); border-radius: var(--radius-card); padding: 3rem; box-shadow: var(--shadow-hover); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
-          <div style="max-width: 720px;">
+        <div class="promise-banner">
+          <div class="promise-text">
             <span class="section-subtitle">OUR COMMITMENT TO YOU</span>
-            <h2 class="section-title" style="font-size: 2.1rem; margin-bottom: 0.8rem;">YOUR SATISFACTION IS OUR TOP PRIORITY</h2>
-            <p class="why-text" style="font-size: 1.05rem; margin-bottom: 0;">We go the extra mile to ensure that you are 100% satisfied with our work. Have special requests or custom styling ideas? Our friendly staff is always ready to assist you.</p>
+            <h2 class="section-title">YOUR SATISFACTION IS OUR TOP PRIORITY</h2>
+            <p class="why-text">We go the extra mile to ensure that you are 100% satisfied with our work. Have special requests or custom styling ideas? Our friendly staff is always ready to assist you.</p>
           </div>
           <div>
             <button class="btn btn-primary btn-lg open-booking-btn" data-service="Custom Detailing Request">
-              Get Your Free Quote →
+              Get Your Free Quote
             </button>
           </div>
         </div>
@@ -358,7 +354,7 @@
 
             <div class="contact-details">
               <div class="detail-item">
-                <div class="detail-icon">📍</div>
+                <div class="detail-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg></div>
                 <div>
                   <h4 style="font-size: 1.1rem; color: var(--text-dark);">Studio Address</h4>
                   <p style="color: var(--text-dark-muted); font-size: 0.95rem;">110-114 Burlington Rd, New Malden, London KT3 4NS</p>
@@ -366,15 +362,15 @@
               </div>
 
               <div class="detail-item">
-                <div class="detail-icon">📞</div>
+                <div class="detail-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg></div>
                 <div>
                   <h4 style="font-size: 1.1rem; color: var(--text-dark);">Phone & WhatsApp</h4>
-                  <p style="color: var(--text-dark-muted); font-size: 0.95rem;">Direct Line: <a href="tel:07490212345" style="color: var(--color-primary); font-weight: 600;">+44 (0) 7490 212345</a></p>
+                  <p style="color: var(--text-dark-muted); font-size: 0.95rem;"><a href="tel:+447724355082">07724 355082</a></p>
                 </div>
               </div>
 
               <div class="detail-item">
-                <div class="detail-icon">🕒</div>
+                <div class="detail-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#clock"/></svg></div>
                 <div>
                   <h4 style="font-size: 1.1rem; color: var(--text-dark);">Business Hours</h4>
                   <p style="color: var(--text-dark-muted); font-size: 0.95rem;">Monday – Friday: 9:00 AM – 6:00 PM<br>Saturday: 9:00 AM – 5:00 PM<br>Sunday: Closed</p>
@@ -384,7 +380,7 @@
           </div>
 
           <div class="quick-contact-card">
-            <h3>Get A Instant Estimate</h3>
+            <h3>Get an Instant Estimate</h3>
             <form id="aboutContactForm">
               <div class="form-group">
                 <label for="contactName">Your Name</label>
@@ -413,10 +409,10 @@
 
   <!-- Modal Booking Overlay -->
   <div class="modal-overlay" id="bookingModal">
-    <div class="modal-card">
-      <button class="modal-close" id="closeModalBtn">&times;</button>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" tabindex="-1">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
       <div class="modal-header">
-        <h2>Book Your Appointment</h2>
+        <h2 id="bookingModalTitle">Book Your Appointment</h2>
         <p>Select your preferred service and time. Our team will confirm your quote promptly.</p>
       </div>
       <form id="modalForm">
@@ -496,7 +492,7 @@
   </footer>
 
   <!-- Script -->
-  <script src="/script.js?v=20261219" defer></script>
+  <script src="/script.js?v=20261227" defer></script>
 </body>
 
 </html>

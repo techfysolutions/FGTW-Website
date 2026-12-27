@@ -14,11 +14,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=20261219">
+  <link rel="stylesheet" href="/styles.css?v=20261227">
   <link rel="canonical" href="https://www.fgtwmotors.com/window-tint">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FGTW Motors">
@@ -116,9 +116,6 @@
 
 <body class="light-theme">
 
-  <!-- Background Ambient Glow Effects -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
 
   <!-- Navigation Header -->
   <header class="site-header" id="navbar">
@@ -139,7 +136,7 @@
                   <a href="/paintless-dent-repair">Paintless Dent Repair (PDR)</a>
                   <a href="/hailstorm-specialist">Hailstorm Specialist</a>
 
-                  <span class="dropdown-heading" style="margin-top: 0.8rem;">Paint Protection & Finish</span>
+                  <span class="dropdown-heading">Paint Protection & Finish</span>
                   <a href="/paint-correction">Paint Correction</a>
                   <a href="/ceramic-coating">Ceramic Coating</a>
                   <a href="/paint-protection-film">Paint Protection Film (PPF)</a>
@@ -178,9 +175,9 @@
       <div class="header-actions">
         <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="WINDOW TINT">
           <span>Get a Free Quote</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </button>
-        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span>
           <span></span>
           <span></span>
@@ -190,10 +187,10 @@
   </header>
 
   <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-header">
       <img src="/assets/logo.png" alt="FGTW Motors" class="drawer-logo">
-      <button class="close-drawer" id="closeDrawerBtn">&times;</button>
+      <button class="close-drawer" id="closeDrawerBtn" aria-label="Close menu">&times;</button>
     </div>
     <ul class="drawer-links">
       <li><a href="/" class="drawer-link">Home</a></li>
@@ -210,12 +207,12 @@
     <!-- Dedicated Service Hero Section -->
     <section class="services-hero-section">
       <div class="container services-hero-content">
-        <div class="breadcrumb-nav" style="justify-content: center;">
+        <div class="breadcrumb-nav">
           <a href="/">Home</a>
           <span>/</span>
           <a href="/services">Services</a>
           <span>/</span>
-          <span>WINDOW TINT</span>
+          <span>Window Tint</span>
         </div>
 
         <h1 class="services-hero-title">WINDOW TINT IN NEW MALDEN</h1>
@@ -224,14 +221,14 @@
           UK-legal car window tinting in New Malden, serving Kingston, South West London and Surrey.
         </p>
 
-        <div style="display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap;">
+        <div class="button-row">
           <button class="btn btn-primary btn-arrow-pill btn-lg open-booking-btn" data-service="WINDOW TINT">
             <span>Book This Service</span>
-            <span class="arrow-circle">→</span>
+            <span class="arrow" aria-hidden="true">→</span>
           </button>
           <a href="#overview" class="btn btn-translucent btn-arrow-pill btn-lg">
             <span>Explore Details</span>
-            <span class="arrow-circle">↓</span>
+            <span class="arrow" aria-hidden="true">↓</span>
           </a>
         </div>
       </div>
@@ -240,7 +237,7 @@
     <!-- Main Content & Sticky Contact Card Layout -->
     <section class="section-padding" id="overview">
       <div class="container">
-        <div class="service-detail-layout" style="display: grid; grid-template-columns: 1fr 340px; gap: 2.5rem; align-items: start;">
+        <div class="service-detail-layout">
           
           <!-- Left Column: Main Overview & Photo Placeholder -->
           <div class="service-main-content">
@@ -250,67 +247,62 @@
             </div>
 
             <!-- CSV Post Body Content -->
-            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2.5rem; box-shadow: var(--shadow-card);">
-<h2 style="color: var(--text-dark); font-size: 1.8rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;"><strong>CAR WINDOW TINTING IN NEW MALDEN AND KINGSTON</strong></h2>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">FGTW Motors fits professional, UK-legal window tint at our New Malden studio. Tint gives you privacy, keeps the cabin cooler, cuts glare and blocks up to 99% of UV rays, which protects your skin and stops the interior fading. Every job is fitted by hand in a clean indoor studio for a smooth, bubble-free finish. We're rated 5.0 from 98 Google reviews.</p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<h2 style="color: var(--text-dark); font-size: 1.8rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;"><strong>WHY CHOOSE OUR WINDOW TINT</strong></h2>
-<ul style="margin-bottom: 1.75rem; padding-left: 1.5rem;">
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>UK-legal, every time:</strong> We follow UK law on the front windscreen and front side windows, so you won't face fines or have to strip the film at an MOT or roadside check. Rear windows can be as dark as you like.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Lifetime warranty on film:</strong> Our high-quality film resists peeling, bubbling and fading for the life of the car.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Heat and glare reduction:</strong> Ceramic and carbon films reject heat without interfering with phone signal, GPS or keyless entry.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>Privacy and security:</strong> Darker rear windows keep bags, child seats and equipment out of sight, and the film helps hold glass together if a window is broken.</p></li>
-  <li style="margin-bottom: 0.75rem; color: var(--text-dark-muted); font-size: 1.02rem;"><p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><strong>A clean factory look:</strong> Films are cut precisely to each window and finished right up to the edge.</p></li>
+            <div class="service-article">
+<h2><strong>CAR WINDOW TINTING IN NEW MALDEN AND KINGSTON</strong></h2>
+<p>FGTW Motors fits professional, UK-legal window tint at our New Malden studio. Tint gives you privacy, keeps the cabin cooler, cuts glare and blocks up to 99% of UV rays, which protects your skin and stops the interior fading. Every job is fitted by hand in a clean indoor studio for a smooth, bubble-free finish. We're rated 5.0 from 98 Google reviews.</p>
+<h2><strong>WHY CHOOSE OUR WINDOW TINT</strong></h2>
+<ul>
+  <li><p><strong>UK-legal, every time:</strong> We follow UK law on the front windscreen and front side windows, so you won't face fines or have to strip the film at an MOT or roadside check. Rear windows can be as dark as you like.</p></li>
+  <li><p><strong>Lifetime warranty on film:</strong> Our high-quality film resists peeling, bubbling and fading for the life of the car.</p></li>
+  <li><p><strong>Heat and glare reduction:</strong> Ceramic and carbon films reject heat without interfering with phone signal, GPS or keyless entry.</p></li>
+  <li><p><strong>Privacy and security:</strong> Darker rear windows keep bags, child seats and equipment out of sight, and the film helps hold glass together if a window is broken.</p></li>
+  <li><p><strong>A clean factory look:</strong> Films are cut precisely to each window and finished right up to the edge.</p></li>
 </ul>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<h2 style="color: var(--text-dark); font-size: 1.8rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;"><strong>WHAT'S THE UK LAW ON WINDOW TINT?</strong></h2>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">For cars first used on or after 1 April 1985, the front windscreen must let at least 75% of light through and the front side windows at least 70%. There is no limit for the rear windscreen and rear passenger windows. We'll show you film samples and explain exactly what's legal for your car before we start.</p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<h2 style="color: var(--text-dark); font-size: 1.8rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;"><strong>HOW MUCH DOES WINDOW TINTING COST?</strong></h2>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">The price depends on the car, the number of windows and the film you choose. Rear-only tints on a hatchback cost less than a full ceramic tint on a large SUV. Send us your car's make and model for a free, no-obligation quote. Most cars are done in a few hours.</p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<h2 style="color: var(--text-dark); font-size: 1.8rem; text-transform: uppercase; font-family: var(--font-display); margin-top: 2rem; margin-bottom: 1rem;"><strong>AREAS WE COVER</strong></h2>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Our studio is at 114 Burlington Rd, New Malden KT3 4NS, a few minutes from the A3. Customers come to us from Kingston upon Thames, Surbiton, Wimbledon, Raynes Park, Worcester Park, Putney, Richmond, Epsom, Esher and across South West London and Surrey.</p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;"><br></p>
-<p style="color: var(--text-dark-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.25rem;">Ready to tint? Call or WhatsApp 07724 355082, or request a free quote online.</p>
+<h2><strong>WHAT'S THE UK LAW ON WINDOW TINT?</strong></h2>
+<p>For cars first used on or after 1 April 1985, the front windscreen must let at least 75% of light through and the front side windows at least 70%. There is no limit for the rear windscreen and rear passenger windows. We'll show you film samples and explain exactly what's legal for your car before we start.</p>
+<h2><strong>HOW MUCH DOES WINDOW TINTING COST?</strong></h2>
+<p>The price depends on the car, the number of windows and the film you choose. Rear-only tints on a hatchback cost less than a full ceramic tint on a large SUV. Send us your car's make and model for a free, no-obligation quote. Most cars are done in a few hours.</p>
+<h2><strong>AREAS WE COVER</strong></h2>
+<p>Our studio is at 114 Burlington Rd, New Malden KT3 4NS, a few minutes from the A3. Customers come to us from Kingston upon Thames, Surbiton, Wimbledon, Raynes Park, Worcester Park, Putney, Richmond, Epsom, Esher and across South West London and Surrey.</p>
+<p>Ready to tint? Call or WhatsApp 07724 355082, or request a free quote online.</p>
             </div>
           </div>
 
           <!-- Right Column: Sticky Contact Us Card -->
-          <aside class="service-sidebar" style="position: sticky; top: 110px;">
-            <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 2rem; box-shadow: var(--shadow-card);">
-              <span class="card-badge highlight" style="position: static; display: inline-block; margin-bottom: 1rem;">GET IN TOUCH</span>
-              <h3 style="font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.75rem; font-family: var(--font-heading); text-transform: uppercase;">CONTACT FGTW MOTORS</h3>
-              <p style="color: var(--text-dark-muted); font-size: 0.92rem; line-height: 1.55; margin-bottom: 1.5rem;">
+          <aside class="service-sidebar">
+            <div class="sidebar-card">
+              <span class="card-badge highlight">GET IN TOUCH</span>
+              <h3>CONTACT FGTW MOTORS</h3>
+              <p>
                 Speak directly with our technicians or send vehicle photos for a fast price estimate.
               </p>
               
-              <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem 0; display: flex; flex-direction: column; gap: 1.1rem;">
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">📞</span>
+              <ul class="sidebar-details">
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Call / WhatsApp</strong>
-                    <a href="https://wa.me/447724355082" target="_blank" style="color: var(--color-primary); font-weight: 700; text-decoration: none; font-size: 1.05rem;">07724 355082</a>
+                    <strong>Call / WhatsApp</strong>
+                    <a href="https://wa.me/447724355082" target="_blank">07724 355082</a>
                   </div>
                 </li>
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">📍</span>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Workshop Location</strong>
-                    <span style="color: var(--text-dark); font-size: 0.9rem; font-weight: 600;">114 Burlington Rd, New Malden KT3 4NS</span>
+                    <strong>Workshop Location</strong>
+                    <span>114 Burlington Rd, New Malden KT3 4NS</span>
                   </div>
                 </li>
-                <li style="display: flex; align-items: center; gap: 0.85rem;">
-                  <span style="font-size: 1.3rem;">🕒</span>
+                <li>
+                  <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#clock"/></svg>
                   <div>
-                    <strong style="display: block; font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Studio Hours</strong>
-                    <span style="color: var(--text-dark-muted); font-size: 0.85rem; font-weight: 500;">Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 5:00 PM</span>
+                    <strong>Studio Hours</strong>
+                    <span>Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 5:00 PM</span>
                   </div>
                 </li>
               </ul>
 
-              <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block" style="text-align: center; display: block; text-decoration: none;">
-                💬 Contact Now
+              <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block">
+                <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chat"/></svg> Contact Now
               </a>
             </div>
           </aside>
@@ -321,58 +313,41 @@
 
     
     <!-- FAQ Section -->
-    <section class="section-padding testimonials-section" id="faqs" style="background: #ffffff; border-top: 1px solid var(--border-light);">
-      <div class="container" style="max-width: 900px;">
+    <section class="section-padding faq-section" id="faqs">
+      <div class="container container-narrow">
         <div class="section-header text-center">
-          <span class="section-subtitle">FREQUENTLY ASKED QUESTIONS</span>
           <h2 class="section-title">WINDOW TINT FAQs</h2>
           <p class="section-description">Key answers to common questions about our window tint service.</p>
         </div>
 
-        <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+        <div class="faq-list">
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q1.</span> WHAT ARE THE BENEFITS OF WINDOW TINTING FOR MY VEHICLE?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              Window tinting offers several benefits, including UV protection, reduced heat and glare inside the vehicle, increased privacy and security, and enhanced aesthetic appeal. Tinted windows can block up to 99% of harmful UV rays, protecting the interior from fading and reducing the risk of skin damage. Additionally, they help keep the car cooler in hot weather, provide a more comfortable driving experience, and add a sleek look to your vehicle.
-            </p>
-          </div>
+          <details class="faq-item" open>
+            <summary><h3>What are the benefits of window tinting for my vehicle?</h3></summary>
+            <p>Window tinting offers several benefits, including UV protection, reduced heat and glare inside the vehicle, increased privacy and security, and enhanced aesthetic appeal. Tinted windows can block up to 99% of harmful UV rays, protecting the interior from fading and reducing the risk of skin damage. Additionally, they help keep the car cooler in hot weather, provide a more comfortable driving experience, and add a sleek look to your vehicle.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q2.</span> WHAT TYPES OF WINDOW TINT ARE AVAILABLE, AND HOW DO I CHOOSE THE RIGHT ONE?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              There are several types of window tint, including dyed, metalised, carbon, ceramic, and hybrid films. Each type offers different levels of heat rejection, durability, and cost. Dyed tints are budget-friendly and provide privacy, while ceramic tints offer superior heat rejection and UV protection without interfering with electronic signals. Choosing the right tint depends on your priorities, such as heat reduction, UV protection, aesthetics, or budget. A professional installer can help you select the best option for your needs and preferences.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>What types of window tint are available, and how do I choose the right one?</h3></summary>
+            <p>There are several types of window tint, including dyed, metalised, carbon, ceramic, and hybrid films. Each type offers different levels of heat rejection, durability, and cost. Dyed tints are budget-friendly and provide privacy, while ceramic tints offer superior heat rejection and UV protection without interfering with electronic signals. Choosing the right tint depends on your priorities, such as heat reduction, UV protection, aesthetics, or budget. A professional installer can help you select the best option for your needs and preferences.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q3.</span> IS WINDOW TINTING LEGAL IN THE UK?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              Yes, within limits. In the UK the front windscreen must let at least 75% of light through and the front side windows at least 70%. There is no legal limit for the rear windscreen and rear passenger windows, so they can be tinted darker. We only fit tint that meets UK law on the front windows, so you avoid fines or an order to remove it.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>Is window tinting legal in the UK?</h3></summary>
+            <p>Yes, within limits. In the UK the front windscreen must let at least 75% of light through and the front side windows at least 70%. There is no legal limit for the rear windscreen and rear passenger windows, so they can be tinted darker. We only fit tint that meets UK law on the front windows, so you avoid fines or an order to remove it.</p>
+          </details>
           
-          <div style="background: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 1.75rem 2rem; box-shadow: var(--shadow-sm);">
-            <h3 style="font-size: 1.15rem; color: var(--text-dark); margin-bottom: 0.75rem; text-transform: uppercase; font-family: var(--font-heading);">
-              <span style="color: var(--color-primary); margin-right: 0.5rem;">Q4.</span> HOW LONG DOES WINDOW TINTING LAST, AND HOW DO I MAINTAIN IT?
-            </h3>
-            <p style="color: var(--text-dark-muted); font-size: 0.95rem; margin-bottom: 0; line-height: 1.6;">
-              The lifespan of window tint depends on the quality of the film and the conditions to which it&#x27;s exposed. High quality tint comes with a lifetime warranty. To maintain your tint, it&#x27;s recommended to clean your windows with a soft cloth and a non-ammonia-based cleaner, as ammonia can degrade the tint over time. Avoid using sharp objects near the tinted windows to prevent scratches. Generally, it&#x27;s best to wait a few days after installation before cleaning to allow the tint to cure fully.
-            </p>
-          </div>
+          <details class="faq-item">
+            <summary><h3>How long does window tinting last, and how do I maintain it?</h3></summary>
+            <p>The lifespan of window tint depends on the quality of the film and the conditions to which it&#x27;s exposed. High quality tint comes with a lifetime warranty. To maintain your tint, it&#x27;s recommended to clean your windows with a soft cloth and a non-ammonia-based cleaner, as ammonia can degrade the tint over time. Avoid using sharp objects near the tinted windows to prevent scratches. Generally, it&#x27;s best to wait a few days after installation before cleaning to allow the tint to cure fully.</p>
+          </details>
           
         </div>
       </div>
     </section>
 
     <!-- 3 Related / Similar Services Section -->
-    <section class="section-padding" style="background: #f8f9fa; border-top: 1px solid var(--border-light);">
+    <section class="section-padding section-alt">
       <div class="container">
         <div class="section-header text-center">
           <span class="section-subtitle">EXPLORE SIMILAR OPTIONS</span>
@@ -383,49 +358,40 @@
 
           <!-- STAR LIGHT Card -->
           <div class="service-card" data-category="custom">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Bespoke & Styling</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/star-light"><img src="/assets/starlight.jpg" alt="Star Light Headliner" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/star-light" style="color: inherit; text-decoration: none;">STAR LIGHT</a></h3>
+            <h3 class="card-title"><a href="/star-light">STAR LIGHT</a></h3>
             <p class="card-text">Enhance your driving experience with our Car Interior Star Light — the perfect way to add a touch of luxury.</p>
             
             <div class="card-footer">
-              <a href="/star-light" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/star-light" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
 
           <!-- PARKING SENSORS Card -->
           <div class="service-card" data-category="custom">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Bespoke & Styling</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/parking-sensors"><img src="/assets/services/parking_sensors.jpg" alt="Parking Sensors Installation" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/parking-sensors" style="color: inherit; text-decoration: none;">PARKING SENSORS</a></h3>
+            <h3 class="card-title"><a href="/parking-sensors">PARKING SENSORS</a></h3>
             <p class="card-text">Make parking safer and easier with our professional Parking Sensors Installation.</p>
             
             <div class="card-footer">
-              <a href="/parking-sensors" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/parking-sensors" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
 
           <!-- CAR WRAPPING Card -->
           <div class="service-card" data-category="custom">
-            <!-- Service Photo & Badge -->
-            <div class="card-badge highlight">Bespoke & Styling</div>
+            <!-- Service Photo -->
             <div class="card-image-bg"><a href="/car-wrapping"><img src="/assets/services/car_wrapping.jpg" alt="Car Wrapping" class="card-img-preview" loading="lazy" decoding="async"></a></div>
 
-            <h3 class="card-title" style="margin-top: 0.25rem;"><a href="/car-wrapping" style="color: inherit; text-decoration: none;">CAR WRAPPING</a></h3>
+            <h3 class="card-title"><a href="/car-wrapping">CAR WRAPPING</a></h3>
             <p class="card-text">Elevate the appearance and longevity of your vehicle with our premier Car Wrapping Service. </p>
             
             <div class="card-footer">
-              <a href="/car-wrapping" class="btn btn-primary card-btn" style="text-align: center; display: block; text-decoration: none;">
-                View Service Page →
-              </a>
+              <a href="/car-wrapping" class="card-link">View service <span class="arrow" aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
@@ -433,18 +399,18 @@
     </section>
 
     <!-- View All 19 Services Catalog Callout Banner -->
-    <section class="section-padding" style="text-align: center; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff;">
-      <div class="container" style="max-width: 850px;">
-        <span class="section-subtitle" style="color: var(--color-primary);">COMPLETE AUTO CARE CATALOG</span>
-        <h2 style="font-size: 2.4rem; color: #ffffff; text-transform: uppercase; margin-bottom: 1.25rem; font-family: var(--font-display);">
+    <section class="section-padding catalog-cta">
+      <div class="container container-narrow">
+        <span class="section-subtitle">COMPLETE AUTO CARE CATALOG</span>
+        <h2 class="section-title">
           LOOKING FOR MORE AUTO CARE OPTIONS?
         </h2>
-        <p style="color: var(--text-grey-light); font-size: 1.1rem; line-height: 1.6; margin-bottom: 2.25rem;">
+        <p class="section-description">
           Discover our full range of 19 specialist detailing, Paintless Dent Repair (PDR), 9H ceramic coatings, and bespoke interior styling services.
         </p>
-        <a href="/services" class="btn btn-primary btn-arrow-pill btn-lg" style="text-decoration: none; display: inline-flex;">
+        <a href="/services" class="btn btn-primary btn-arrow-pill btn-lg">
           <span>View All 19 Services Catalog</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
       </div>
     </section>
@@ -452,16 +418,16 @@
 
   <!-- Modal Booking Overlay -->
   <div class="modal-overlay" id="bookingModal">
-    <div class="modal-card">
-      <button class="modal-close" id="closeModalBtn">&times;</button>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" tabindex="-1">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
       <div class="modal-header">
-        <h2>Book WINDOW TINT</h2>
+        <h2 id="bookingModalTitle">Book WINDOW TINT</h2>
         <p>Confirm your appointment request. Our team will contact you promptly.</p>
       </div>
       <form id="modalForm">
         <div class="form-group">
           <label for="modalService">Selected Service</label>
-          <input type="text" id="modalService" value="WINDOW TINT" readonly style="background-color: #f1f5f9; font-weight: 600;">
+          <input type="text" id="modalService" value="WINDOW TINT" readonly>
         </div>
         <div class="form-row">
           <div class="form-group col-6">
@@ -529,7 +495,7 @@
   </footer>
 
   <!-- Script -->
-  <script src="/script.js?v=20261219" defer></script>
+  <script src="/script.js?v=20261227" defer></script>
 </body>
 
 </html>

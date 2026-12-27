@@ -14,11 +14,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=20261219">
+  <link rel="stylesheet" href="/styles.css?v=20261227">
   <link rel="canonical" href="https://www.fgtwmotors.com/contact">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FGTW Motors">
@@ -62,9 +62,6 @@
 
 <body class="light-theme">
 
-  <!-- Background Ambient Glow Effects -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
 
   <!-- Navigation Header -->
   <header class="site-header" id="navbar">
@@ -85,7 +82,7 @@
                   <a href="/paintless-dent-repair">Paintless Dent Repair (PDR)</a>
                   <a href="/hailstorm-specialist">Hailstorm Specialist</a>
 
-                  <span class="dropdown-heading" style="margin-top: 0.8rem;">Paint Protection & Finish</span>
+                  <span class="dropdown-heading">Paint Protection & Finish</span>
                   <a href="/paint-correction">Paint Correction</a>
                   <a href="/ceramic-coating">Ceramic Coating</a>
                   <a href="/paint-protection-film">Paint Protection Film (PPF)</a>
@@ -124,9 +121,9 @@
       <div class="header-actions">
         <button class="btn btn-primary btn-arrow-pill open-booking-btn" data-service="General Enquiry">
           <span>Get a Free Quote</span>
-          <span class="arrow-circle">→</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </button>
-        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span>
           <span></span>
           <span></span>
@@ -136,10 +133,10 @@
   </header>
 
   <!-- Mobile Drawer Menu -->
-  <div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-header">
       <img src="/assets/logo.png" alt="FGTW Motors" class="drawer-logo">
-      <button class="close-drawer" id="closeDrawerBtn">&times;</button>
+      <button class="close-drawer" id="closeDrawerBtn" aria-label="Close menu">&times;</button>
     </div>
     <ul class="drawer-links">
       <li><a href="/" class="drawer-link">Home</a></li>
@@ -156,7 +153,7 @@
     <!-- Contact Page Hero -->
     <section class="services-hero-section" id="contact-hero">
       <div class="container services-hero-content">
-        <div class="breadcrumb-nav" style="justify-content: center;">
+        <div class="breadcrumb-nav">
           <a href="/">Home</a>
           <span>/</span>
           <span>Contact</span>
@@ -174,12 +171,12 @@
       <div class="container">
         <div class="studio-info-grid">
           <div class="studio-info-card">
-            <span class="card-badge highlight" style="position: static; display: inline-block; margin-bottom: 1rem;">GET IN TOUCH</span>
+            <span class="card-badge highlight">GET IN TOUCH</span>
             <h2>NEW MALDEN STUDIO</h2>
 
-            <div class="contact-details" style="margin: 1.75rem 0;">
+            <div class="contact-details">
               <div class="detail-item">
-                <div class="detail-icon">📍</div>
+                <div class="detail-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg></div>
                 <div>
                   <strong>Studio Address</strong>
                   <p>110-114 Burlington Rd, New Malden, London KT3 4NS</p>
@@ -187,7 +184,7 @@
               </div>
 
               <div class="detail-item">
-                <div class="detail-icon">📞</div>
+                <div class="detail-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#phone"/></svg></div>
                 <div>
                   <strong>Phone / WhatsApp</strong>
                   <p><a href="tel:+447724355082">07724 355082</a> &nbsp;|&nbsp; <a href="https://wa.me/447724355082" target="_blank" rel="noopener">+44 7724 355082</a></p>
@@ -195,7 +192,7 @@
               </div>
 
               <div class="detail-item">
-                <div class="detail-icon">✉️</div>
+                <div class="detail-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#mail"/></svg></div>
                 <div>
                   <strong>Email</strong>
                   <p><a href="mailto:fgtwmotors@gmail.com">fgtwmotors@gmail.com</a></p>
@@ -203,7 +200,7 @@
               </div>
 
               <div class="detail-item">
-                <div class="detail-icon">🕒</div>
+                <div class="detail-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#clock"/></svg></div>
                 <div>
                   <strong>Studio Hours</strong>
                   <p>Mon - Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 5:00 PM | Sun: Closed</p>
@@ -211,11 +208,11 @@
               </div>
             </div>
 
-            <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block" style="text-align: center; display: block; text-decoration: none; margin-bottom: 0.75rem;">
-              💬 Contact Now
+            <a href="https://wa.me/447724355082" target="_blank" class="btn btn-primary btn-block">
+              <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chat"/></svg> Contact Now
             </a>
             <button class="btn btn-secondary btn-block open-booking-btn" data-service="General Enquiry">
-              📅 Book Appointment
+              Book Appointment
             </button>
           </div>
 
@@ -234,8 +231,8 @@
       <div class="container">
         <div class="section-header text-center">
           <span class="section-subtitle">HOW IT WORKS</span>
-          <h2 class="section-title" style="color: #ffffff;">OUR PROCESS</h2>
-          <p class="section-description" style="color: var(--text-grey-light);">
+          <h2 class="section-title">OUR PROCESS</h2>
+          <p class="section-description">
             Visit FGTW Motors today and treat your car to the care it deserves. Experience the difference of a professional studio that leaves your vehicle looking pristine, inside and out.
           </p>
         </div>
@@ -262,8 +259,8 @@
     </section>
 
     <!-- Send a Message -->
-    <section class="section-padding" style="background: var(--bg-light-body);">
-      <div class="container" style="max-width: 640px;">
+    <section class="section-padding">
+      <div class="container container-form">
         <div class="quick-contact-card">
           <h3>Send Us A Message</h3>
           <form id="contactPageForm">
@@ -291,8 +288,7 @@
             </div>
             <div class="form-group">
               <label for="cpMessage">Message</label>
-              <textarea id="cpMessage" rows="4" placeholder="Tell us about your vehicle and what you need..."
-                style="width: 100%; padding: 0.85rem 1rem; background-color: #f8f9fa; border: 1px solid var(--border-light); border-radius: var(--radius-sm); color: var(--text-dark); font-family: var(--font-body); font-size: 0.95rem; outline: none; resize: vertical;"></textarea>
+              <textarea id="cpMessage" rows="4" placeholder="Tell us about your vehicle and what you need..."></textarea>
             </div>
             <button type="submit" class="btn btn-primary btn-block">Send Message</button>
           </form>
@@ -303,10 +299,10 @@
 
   <!-- Interactive Booking Modal -->
   <div class="modal-overlay" id="bookingModal">
-    <div class="modal-card">
-      <button class="modal-close" id="closeModalBtn">&times;</button>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" tabindex="-1">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">&times;</button>
       <div class="modal-header">
-        <h2>BOOK AN APPOINTMENT</h2>
+        <h2 id="bookingModalTitle">BOOK AN APPOINTMENT</h2>
         <p>Schedule your vehicle consultation at FGTW Motors New Malden Studio.</p>
       </div>
       <form id="bookingForm" class="modal-form">
@@ -415,7 +411,7 @@
   </footer>
 
   <!-- Main JavaScript File -->
-  <script src="/script.js?v=20261219" defer></script>
+  <script src="/script.js?v=20261227" defer></script>
 </body>
 
 </html>
