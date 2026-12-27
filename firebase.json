@@ -326,6 +326,61 @@
         "type": 301
       },
       {
+        "source": "/import-1/kingston-upon-thames",
+        "destination": "/areas/kingston",
+        "type": 301
+      },
+      {
+        "source": "/import-1/south-west-london",
+        "destination": "/areas/south-west-london",
+        "type": 301
+      },
+      {
+        "source": "/import-1/surrey",
+        "destination": "/areas/surrey",
+        "type": 301
+      },
+      {
+        "source": "/import-1/**",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/services/detail-&-valet",
+        "destination": "/detail-and-valet",
+        "type": 301
+      },
+      {
+        "source": "/services/detail-%26-valet",
+        "destination": "/detail-and-valet",
+        "type": 301
+      },
+      {
+        "source": "/services/star-light-",
+        "destination": "/star-light",
+        "type": 301
+      },
+      {
+        "source": "/services/dash-cam-installation",
+        "destination": "/dash-cam-installation",
+        "type": 301
+      },
+      {
+        "source": "/services/caliper-painting",
+        "destination": "/caliper-painting",
+        "type": 301
+      },
+      {
+        "source": "/services/ambient-light-installation",
+        "destination": "/ambient-light-installation",
+        "type": 301
+      },
+      {
+        "source": "/blog-categories/**",
+        "destination": "/services",
+        "type": 301
+      },
+      {
         "source": "/post/**",
         "destination": "/services",
         "type": 301
