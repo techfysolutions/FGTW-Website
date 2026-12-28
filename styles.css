@@ -1,9 +1,9 @@
 /* ==========================================================================
    FGTW MOTORS — DESIGN SYSTEM & STYLESHEET
 
-   Principles: the photography carries the page, red marks actions only,
-   and motion is feedback (press, menu, pop-up), never decoration. The single
-   exception is the scroll-driven studio video on the home page.
+   Principles: the photography carries the page and red marks actions only.
+   Motion has one idea, photos unveil and text rises to meet them, played once
+   per element. See "Motion" near the end of this file.
    ========================================================================== */
 
 :root {
@@ -38,6 +38,7 @@
 
   /* Motion */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 
   --header-height: 76px;
@@ -957,9 +958,21 @@ strong {
   gap: 2.5rem 2rem;
 }
 
-.why-card {
+.why-card,
+.process-step {
+  position: relative;
   padding-top: 1.5rem;
-  border-top: 1px solid var(--border-strong);
+}
+
+/* A real element rather than a border, so it can draw itself in */
+.why-card::before,
+.process-step::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: var(--border-strong);
+  transform-origin: 0 50%;
 }
 
 .why-icon {
@@ -993,6 +1006,12 @@ strong {
 }
 
 /* --- Owner message and studio story --- */
+.media-frame {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: var(--ink-raised);
+}
+
 .owner-wrapper {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -1006,7 +1025,6 @@ strong {
   height: 560px;
   object-fit: cover;
   object-position: center 62%;
-  border-radius: var(--radius-card);
 }
 
 .owner-badge-floating {
@@ -1164,9 +1182,8 @@ strong {
   gap: 2rem;
 }
 
-.process-step {
-  padding-top: 1.25rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.3);
+.process-step::before {
+  background: rgba(255, 255, 255, 0.3);
 }
 
 .process-step-number {
@@ -1414,7 +1431,6 @@ input[readonly] {
   width: 100%;
   height: 460px;
   object-fit: cover;
-  border-radius: var(--radius-card);
 }
 
 .about-experience-floating {
@@ -1962,6 +1978,184 @@ input[readonly] {
   }
 }
 
+/* ==========================================================================
+   Motion
+   script.js adds .reveal only to things still below the screen, then
+   .is-visible once as they scroll in. Without the script nothing is hidden.
+   ========================================================================== */
+
+/* Opening moment: the headline leads, the rest follows, the photo settles */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-phase-1 > *,
+  .services-hero-content > *,
+  .about-hero-text > * {
+    animation: rise 700ms var(--ease-out) both;
+    animation-delay: var(--delay, 0ms);
+  }
+  .hero-title-ref,
+  .services-hero-title,
+  .about-hero-title {
+    --rise: 28px;
+    animation-duration: 900ms;
+  }
+  .hero-desc,
+  .services-hero-desc,
+  .about-hero-description {
+    --delay: 140ms;
+  }
+  .hero-phase-1 .hero-actions-ref,
+  .services-hero-content .button-row,
+  .services-hero-content .filter-tabs,
+  .about-hero-badges {
+    --delay: 230ms;
+  }
+  .about-hero-text .hero-actions-ref {
+    --delay: 290ms;
+  }
+  .hero-badge,
+  .breadcrumb-nav {
+    --rise: 0px;
+  }
+  .hero-video-element {
+    animation: settle 1600ms var(--ease-out) both;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(var(--rise, 16px));
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.08);
+  }
+}
+
+/* Text and small items rise into place */
+.reveal-rise,
+.reveal-card > *,
+.reveal-line > * {
+  opacity: 0;
+  translate: 0 22px;
+}
+
+.reveal-card > *,
+.reveal-line > * {
+  translate: 0 14px;
+}
+
+.reveal-rise.is-visible,
+.reveal-card.is-visible > *,
+.reveal-line.is-visible > * {
+  opacity: 1;
+  translate: none;
+  transition: opacity 700ms var(--ease-out) var(--delay, 0ms), translate 700ms var(--ease-out) var(--delay, 0ms);
+}
+
+/* Photos unveil from the top while the picture settles back */
+.reveal-photo,
+.reveal-card > .card-image-bg {
+  opacity: 1;
+  translate: none;
+  clip-path: inset(0 0 100% 0 round var(--radius-card));
+}
+
+.reveal-photo > img,
+.reveal-card > .card-image-bg img {
+  scale: 1.14;
+}
+
+.reveal-photo.is-visible,
+.reveal-card.is-visible > .card-image-bg {
+  clip-path: inset(0 0 0 0 round var(--radius-card));
+  transition: clip-path 900ms var(--ease-in-out) var(--delay, 0ms);
+}
+
+.reveal-photo.is-visible > img,
+.reveal-card.is-visible > .card-image-bg img {
+  scale: 1;
+  transition: scale 1300ms var(--ease-out) var(--delay, 0ms);
+}
+
+/* Card text arrives as its photo finishes opening */
+.reveal-card.is-visible > :not(.card-image-bg) {
+  transition-delay: calc(var(--delay, 0ms) + 380ms);
+}
+
+/* Rules above the reasons and process steps draw from the left */
+.reveal-line::before {
+  transform: scaleX(0);
+}
+
+.reveal-line.is-visible::before {
+  transform: none;
+  transition: transform 900ms var(--ease-in-out) var(--delay, 0ms);
+}
+
+@media (max-width: 768px) {
+  /* Compact rows: one light move each, so quick scrolling never waits */
+  .reveal-card > .card-image-bg {
+    clip-path: inset(0 0 100% 0 round var(--radius-sm));
+  }
+  .reveal-card.is-visible > .card-image-bg {
+    clip-path: inset(0 0 0 0 round var(--radius-sm));
+    transition-duration: 700ms;
+  }
+  .reveal-card.is-visible > :not(.card-image-bg) {
+    transition-duration: 500ms;
+    transition-delay: calc(var(--delay, 0ms) + 120ms);
+  }
+}
+
+/* Large photos drift slightly against the page, where the browser can do it
+   without script (Chrome, Safari 26). Elsewhere they simply sit still. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .media-frame > img,
+    .service-showcase-frame > img {
+      height: calc(100% + 56px);
+      margin-top: -28px;
+      animation: drift linear both;
+      animation-timeline: view();
+    }
+    .owner-image-frame .media-frame {
+      height: 560px;
+    }
+    .about-hero-img-frame .media-frame {
+      height: 460px;
+    }
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: translateY(-28px);
+  }
+  to {
+    transform: translateY(28px);
+  }
+}
+
+@media (max-width: 768px) {
+  .owner-image-frame .media-frame {
+    height: 420px;
+  }
+  .about-hero-img-frame .media-frame {
+    height: 300px;
+  }
+}
+
+@media print {
+  .reveal,
+  .reveal * {
+    opacity: 1 !important;
+    clip-path: none !important;
+  }
+}
+
 /* --- Accessibility preferences --- */
 @media (prefers-reduced-motion: reduce) {
   .btn:active,
@@ -1972,6 +2166,27 @@ input[readonly] {
   }
   .dropdown-menu {
     transform: translateX(-50%);
+  }
+  /* Reveals become a plain fade: no movement, no unveiling, no waiting */
+  .reveal,
+  .reveal > *,
+  .reveal img,
+  .reveal::before {
+    --delay: 0ms;
+    translate: none !important;
+    scale: none !important;
+    clip-path: none !important;
+    transform: none !important;
+    transition-delay: 0ms !important;
+  }
+  .reveal-photo,
+  .reveal-card > .card-image-bg {
+    opacity: 0;
+  }
+  .reveal-photo.is-visible,
+  .reveal-card.is-visible > .card-image-bg {
+    opacity: 1;
+    transition: opacity 500ms ease;
   }
   /* The menu fades instead of sliding */
   .mobile-drawer {
