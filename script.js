@@ -280,8 +280,72 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* --- 6. Home hero: scroll-driven studio video ---
-     The only scroll animation on the site. Everything else appears straight away. */
+  /* --- 6. Reveal on scroll ---
+     Each element plays once. Only things still below the screen are prepared, so
+     nothing already in view flickers, and with no script the page is simply visible. */
+  const reveals = [
+    ['reveal-photo', '.media-frame, .service-showcase-frame'],
+    ['reveal-card', '.service-card'],
+    ['reveal-line', '.why-card, .process-step'],
+    ['reveal-rise', [
+      '.section-header', '.brand-section > .container:first-child', '.brand-box', '.services-more',
+      '.owner-text-col', '.owner-text-content', '.promise-banner', '.contact-wrapper > *',
+      '.studio-info-grid', '.container-form > .quick-contact-card', '.faq-list', '.sidebar-card',
+      '.catalog-cta .container', '.owner-message-section > .container > .text-center', '.footer-content > *'
+    ].join(', ')]
+  ];
+
+  if ('IntersectionObserver' in window) {
+    // Shrinking gaps, so a row arrives as a wave rather than a metronome
+    const delays = [0, 90, 165, 225, 275, 315, 345, 365];
+
+    const show = (el, delay) => {
+      el.style.setProperty('--delay', delay + 'ms');
+      el.classList.add('is-visible');
+    };
+
+    // A fully masked photo counts as off screen, so its parent is watched instead
+    const revealFor = new Map();
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      const perGroup = new Map();
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+        revealObserver.unobserve(target);
+        const el = revealFor.get(target);
+        if (el.classList.contains('is-visible')) return;
+        const position = perGroup.get(target.parentElement) || 0;
+        perGroup.set(target.parentElement, position + 1);
+        show(el, delays[Math.min(position, delays.length - 1)]);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+
+    const pending = [];
+    reveals.forEach(([kind, selector]) => {
+      document.querySelectorAll(selector).forEach((el) => {
+        if (el.getBoundingClientRect().top < window.innerHeight) return;
+        pending.push([el, kind]);
+      });
+    });
+    pending.forEach(([el, kind]) => {
+      el.classList.add('reveal', kind);
+      const watched = kind === 'reveal-photo' ? el.parentElement : el;
+      revealFor.set(watched, el);
+      revealObserver.observe(watched);
+    });
+
+    // Never keep someone waiting for content they asked for directly
+    const showNow = (el) => { if (!el.classList.contains('is-visible')) show(el, 0); };
+    document.addEventListener('focusin', (e) => {
+      const el = e.target.closest('.reveal');
+      if (el) showNow(el);
+    });
+    tabBtns.forEach((btn) => btn.addEventListener('click', () => serviceCards.forEach((card) => {
+      if (card.classList.contains('reveal')) showNow(card);
+    })));
+  }
+
+  /* --- 7. Home hero: scroll-driven studio video --- */
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduceMotion && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
     gsap.registerPlugin(ScrollTrigger);
@@ -313,32 +377,45 @@ document.addEventListener('DOMContentLoaded', () => {
         if (videoScrollInitialized) return;
         videoScrollInitialized = true;
 
-        // Ensure video currentTime is 0 at top
-        try {
-          heroVideo.currentTime = 0;
-        } catch (e) {
-          console.warn('Video currentTime setup:', e);
-        }
+        // Ask for one frame at a time. Setting currentTime again before the last
+        // seek has finished cancels it, which on phones looks like a frozen video.
+        let targetTime = 0;
+        const seek = () => {
+          if (heroVideo.seeking || !heroVideo.duration) return;
+          if (Math.abs(heroVideo.currentTime - targetTime) > 0.03) heroVideo.currentTime = targetTime;
+        };
+        heroVideo.addEventListener('seeked', seek);
+
+        // iPhones only paint seeked frames once a video has played, so play it
+        // muted for an instant. Low Power Mode refuses; the first touch retries.
+        const prime = () => {
+          const started = heroVideo.play();
+          if (!started) return;
+          started.then(() => {
+            heroVideo.pause();
+            document.removeEventListener('touchend', prime);
+            seek();
+          }).catch(() => {});
+        };
+        document.addEventListener('touchend', prime, { passive: true });
+        prime();
 
         // 1. Pin the hero and tie the video to scroll
         const heroTimeline = gsap.timeline({
+          // The timeline trails the scroll slightly, so the car glides with the text
+          onUpdate() {
+            const progress = this.progress();
+            targetTime = progress * (heroVideo.duration || 0);
+            seek();
+            if (scrubBarFill) scrubBarFill.style.transform = 'scaleX(' + progress + ')';
+          },
           scrollTrigger: {
             trigger: heroWrapper,
             start: 'top top',
             end: '+=1800',
             pin: '#hero',
             scrub: 0.8,
-            anticipatePin: 1,
-            onUpdate: (self) => {
-              // Smooth video frame scrubbing linked to scroll progress (0.0 to 1.0)
-              if (heroVideo.duration && !isNaN(heroVideo.duration)) {
-                const targetTime = self.progress * heroVideo.duration;
-                if (Math.abs(heroVideo.currentTime - targetTime) > 0.03) {
-                  heroVideo.currentTime = targetTime;
-                }
-              }
-              if (scrubBarFill) scrubBarFill.style.transform = 'scaleX(' + self.progress + ')';
-            }
+            anticipatePin: 1
           }
         });
 
