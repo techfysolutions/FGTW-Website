@@ -2156,8 +2156,187 @@ input[readonly] {
   }
 }
 
+/* --- Social button: fixed circle on the left, opens upwards --- */
+.social-dock {
+  position: fixed;
+  left: calc(20px + env(safe-area-inset-left));
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  z-index: 900; /* under the header, menu and booking pop-up */
+}
+
+.social-dock-toggle {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border: 2px solid #ffffff; /* separates it from red buttons scrolling past */
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 160ms var(--ease-out), background-color 150ms ease;
+}
+
+.social-dock-toggle:active {
+  transform: scale(0.95);
+}
+
+/* White ring inside a dark one, so focus shows on any section behind it */
+.social-dock :focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--ink);
+}
+
+.social-dock-toggle svg {
+  grid-area: 1 / 1;
+  transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out);
+}
+
+.social-dock .icon-close,
+.social-dock.open .icon-share {
+  opacity: 0;
+  transform: rotate(-45deg) scale(0.9);
+}
+
+.social-dock.open .icon-close {
+  opacity: 1;
+  transform: none;
+}
+
+.social-dock-list {
+  position: absolute;
+  left: 4px;
+  bottom: calc(100% + 14px);
+  display: grid;
+  gap: 10px;
+  visibility: hidden;
+  transition: visibility 160ms;
+}
+
+.social-dock.open .social-dock-list {
+  visibility: visible;
+  transition: visibility 0s;
+}
+
+.social-dock-list li {
+  opacity: 0;
+  transform: translateY(12px) scale(0.95);
+  transform-origin: 24px 100%;
+  transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out);
+}
+
+.social-dock.open li {
+  opacity: 1;
+  transform: none;
+  transition-duration: 240ms;
+  transition-delay: calc(var(--step) * 40ms);
+}
+
+.social-dock-link {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  min-width: 100%;
+  padding-right: 18px;
+  border-radius: var(--radius-pill);
+  background: #ffffff;
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.35);
+  color: var(--text-dark);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 160ms var(--ease-out), background-color 150ms ease;
+}
+
+.social-dock-link:active {
+  transform: scale(0.97);
+}
+
+.social-dock-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-right: 12px;
+  border-radius: 50%;
+  color: #ffffff;
+}
+
+.social-dock-icon.is-whatsapp {
+  background: #25d366;
+}
+
+.social-dock-icon.is-instagram {
+  background: linear-gradient(45deg, #f58529, #dd2a7b 50%, #8134af);
+}
+
+.social-dock-icon.is-facebook {
+  background: #1877f2;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .social-dock-toggle:hover {
+    background: var(--color-primary-hover);
+  }
+  .social-dock-link:hover {
+    background: var(--surface-alt);
+  }
+}
+
+/* Screens with no side margin to sit in: keep the hero's scroll hint and the
+   footer's last line clear of the circle */
+@media (max-width: 1368px) {
+  .hero-scroll-cue {
+    padding-left: 76px;
+  }
+  .footer-bottom {
+    padding-bottom: 72px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding-bottom: 5.25rem;
+  }
+  .social-dock {
+    left: calc(14px + env(safe-area-inset-left));
+    bottom: calc(14px + env(safe-area-inset-bottom));
+  }
+  .social-dock-toggle {
+    width: 52px;
+    height: 52px;
+  }
+  .social-dock-list {
+    left: 2px;
+  }
+}
+
+@media (max-width: 768px) and (max-height: 700px) {
+  .hero-section {
+    padding-bottom: 4.75rem;
+  }
+}
+
+@media print {
+  .social-dock {
+    display: none;
+  }
+}
+
 /* --- Accessibility preferences --- */
 @media (prefers-reduced-motion: reduce) {
+  /* The social links fade in place */
+  .social-dock-toggle:active,
+  .social-dock-link:active,
+  .social-dock-toggle svg,
+  .social-dock li {
+    transform: none !important;
+    transition-delay: 0ms !important;
+  }
   .btn:active,
   .close-drawer:active,
   .modal-close:active,
