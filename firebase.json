@@ -4,6 +4,10 @@
     "ignore": [
       "firebase.json",
       "**/.*",
+      ".agents/**",
+      ".claude/**",
+      ".impeccable/**",
+      "skills-lock.json",
       "**/node_modules/**",
       "Services/**",
       "scratch/**",
